@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dr Mehreen Alam Portfolio</title>
+<meta name="claude:search" content="A one-page freelancer portfolio website for an AI engineer offering chatbots, voice agents, SaaS, full stack, DevOps and automation work. Visitors browse services, filter project case studies, read research credentials and follow links to Upwork, LinkedIn and the company site. Deep navy hero with a portrait and a live call transcript card, white service grid and a process route.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE confident, senior, warm: a consultant's portfolio for Upwork clients
+   IDEA a live AI call console: transcripts, waveforms and system routes from her own products
+   PICTURE portrait beside a live Urdu-English call card with a moving waveform
+   COLOUR navy #0F172A (UrduX) dominant, white support, coral #FF6B4A accent, sky #7DD3FC for signals
+   TYPE Plus Jakarta Sans 800 + Inter
+   LAYOUT hero: copy + stats left, portrait and call card right; phone: title, portrait, buttons */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b1120);--ink:light-dark(#0f172a,#e8edf5);--mut:light-dark(#475569,#9aa7bb);--line:light-dark(#e2e8f0,#1f2a40);--soft:light-dark(#f4f6fa,#111a2e);--navy:#0f172a;--navy2:#16213a;--coral:#ff6b4a;--sky:#7dd3fc}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Plus Jakarta Sans",Inter,sans-serif;letter-spacing:-.02em;line-height:1.08;margin:0;text-wrap:balance}
+h2{font-size:clamp(30px,4vw,44px)}
+a{color:inherit}
+img{max-width:100%;display:block}
+.band{padding-block:clamp(48px,6vw,88px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 20px;border-radius:999px;font-weight:600;text-decoration:none;border:1.5px solid transparent;transition:transform .15s,background .15s}
+.btn:hover{transform:translateY(-1px)}
+.btn:focus-visible,button:focus-visible{outline:3px solid var(--sky);outline-offset:3px}
+.b1{background:var(--coral);color:#fff}
+.b2{border-color:currentColor}
+.lede{font-size:18px;color:var(--mut);max-width:62ch;margin:14px 0 0}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--navy) 92%,transparent);backdrop-filter:blur(10px);color:#fff;padding:12px max(5vw,16px)}
+nav .wrap{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
+.logo{font-family:"Plus Jakarta Sans",Inter,sans-serif;font-weight:800;font-size:18px;text-decoration:none}
+.logo span{color:var(--sky);font-weight:500;font-size:14px;margin-left:6px}
+.links{display:flex;gap:18px;margin-left:auto;flex-wrap:wrap}
+.links a{text-decoration:none;color:#cbd5e1;font-size:15px}
+.links a:hover{color:#fff}
+nav .btn{min-height:40px;padding:0 16px;font-size:14px}
+@media(max-width:760px){.links{display:none}nav .btn{margin-left:auto}}
+</style>
+<nav><div class="wrap">
+  <a class="logo" href="#top">Dr Mehreen Alam<span>AI engineer</span></a>
+  <div class="links"><a href="#services">Services</a><a href="#work">Work</a><a href="#research">Research</a><a href="#process">Process</a><a href="#contact">Contact</a></div>
+  <a class="btn b1 js-upwork" href="https://www.upwork.com/">Hire me on Upwork</a>
+</div></nav>
+
+<style>
+.hero{background:var(--navy);color:#fff;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(60% 70% at 85% 30%,#1e3a5f 0%,transparent 70%);pointer-events:none}
+.hgrid{position:relative;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(28px,5vw,72px);align-items:center}
+.avail{display:inline-flex;align-items:center;gap:8px;font-size:14px;color:#cbd5e1;background:#ffffff12;border:1px solid #ffffff22;padding:6px 14px;border-radius:999px}
+.avail i{width:8px;height:8px;border-radius:50%;background:#4ade80;box-shadow:0 0 0 4px #4ade8033}
+.hero h1{font-size:clamp(36px,5.2vw,60px);margin:20px 0 0}
+.hero h1 em{font-style:normal;color:var(--sky)}
+.hero .lede{color:#cbd5e1}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.hero .b2{color:#fff}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(8.5em,1fr));gap:18px;margin-top:36px;padding-top:24px;border-top:1px solid #ffffff22}
+.stats b{display:block;font-family:"Plus Jakarta Sans",Inter,sans-serif;font-size:clamp(26px,3vw,34px);font-weight:800}
+.stats span{font-size:14px;color:#94a3b8}
+.stage{position:relative;max-width:460px;justify-self:end;width:100%}
+.photo{border-radius:28px;overflow:hidden;aspect-ratio:4/5;background:#1e293b;box-shadow:0 30px 60px -30px #000}
+.photo img{width:100%;height:100%;object-fit:cover;object-position:50% 20%}
+.call{position:absolute;left:-14%;bottom:-6%;width:78%;background:#fff;color:#0f172a;border-radius:18px;padding:14px 16px;box-shadow:0 24px 50px -20px #000a}
+.call .top{display:flex;justify-content:space-between;align-items:center;font-size:13px;font-weight:600}
+.call .top em{font-style:normal;color:#16a34a}
+.wave{display:flex;align-items:center;gap:3px;height:34px;margin:8px 0}
+.wave i{flex:1;background:var(--coral);border-radius:2px;height:30%;animation:w 1.1s ease-in-out infinite}
+@keyframes w{50%{height:100%}}
+.msg{font-size:13px;line-height:1.45;padding:7px 10px;border-radius:10px;margin-top:6px}
+.msg.u{background:#f1f5f9}
+.msg.a{background:#e0f2fe}
+.msg small{display:block;color:#64748b;font-size:11px;font-weight:600}
+.chip{position:absolute;top:6%;right:-6%;background:var(--coral);color:#fff;font-size:13px;font-weight:600;padding:8px 14px;border-radius:999px}
+@media(max-width:860px){.hgrid{grid-template-columns:1fr}.stage{justify-self:center;max-width:380px;margin:10px auto 32px}.call{left:-10px;width:86%}.chip{right:0}}
+@media(max-width:600px){.stage{max-width:none;padding:0 4px}.call{left:-4px;bottom:-24px}.hero .text{display:contents}.hgrid{display:flex;flex-direction:column;align-items:stretch}.stage{order:2}.cta{order:3}.stats{order:4}}
+</style>
+<header class="hero band" id="top"><div class="wrap hgrid">
+  <div class="text">
+    <div>
+      <span class="avail"><i></i>Available for new Upwork projects</span>
+      <h1>I build AI that <em>talks to your customers</em>, and the systems that keep it running.</h1>
+      <p class="lede">PhD in Artificial Intelligence, Assistant Professor at FAST-NUCES and founder of UrduX. I design, build and deploy chatbots, voice agents and SaaS products end to end, from the first prototype to production on the cloud.</p>
+    </div>
+    <div class="cta">
+      <a class="btn b1 js-upwork" href="https://www.upwork.com/">View my Upwork profile</a>
+      <a class="btn b2" href="https://www.urdux.tech/">Visit UrduX</a>
+    </div>
+    <div class="stats">
+      <div><b>20+ yrs</b><span>in AI and computing</span></div>
+      <div><b>PhD</b><span>Artificial Intelligence</span></div>
+      <div><b>580+</b><span>research citations</span></div>
+      <div><b>7</b><span>languages in production</span></div>
+    </div>
+  </div>
+  <div class="stage">
+    <div class="photo"><img src="mehreen.jpg" alt="Portrait of Dr Mehreen Alam" width="503" height="717"></div>
+    <span class="chip">Founder, UrduX</span>
+    <div class="call" aria-hidden="true">
+      <div class="top"><span>Voice agent, live call</span><em>● 00:42</em></div>
+      <div class="wave" id="wave"></div>
+      <div class="msg u"><small>Caller</small>Kal subah appointment mil sakti hai?</div>
+      <div class="msg a"><small>Agent</small>Ji, 10:30 available hai. Confirm kar doon?</div>
+    </div>
+  </div>
+</div></header>
+
+<style>
+.ticker{background:var(--navy2);color:#cbd5e1;overflow:hidden;padding:16px 0;border-top:1px solid #ffffff14}
+.track{display:flex;gap:44px;width:max-content;animation:t 40s linear infinite;font-weight:600;font-size:15px;white-space:nowrap}
+.track span::before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--coral);margin-right:12px;vertical-align:middle}
+@keyframes t{to{transform:translateX(-50%)}}
+</style>
+<div class="ticker" aria-label="Technologies I work with"><div class="track" id="track"></div></div>
+
+<style>
+.head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:end;margin-bottom:40px}
+.head p{color:var(--mut);margin:0}
+.svc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.card{border:1px solid var(--line);border-radius:20px;padding:24px;background:var(--bg);display:flex;flex-direction:column}
+.ico{width:48px;height:48px;border-radius:14px;background:var(--navy);display:grid;place-items:center;margin-bottom:18px}
+.ico svg{width:26px;height:26px;stroke:var(--sky);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.card h3{font-size:21px}
+.card p{color:var(--mut);margin:8px 0 14px;font-size:15px}
+.card ul{margin:0 0 16px;padding-left:18px;font-size:15px}
+.card li{margin:3px 0}
+.tech{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto}
+.tech span{font-size:13px;background:var(--soft);border:1px solid var(--line);padding:3px 10px;border-radius:999px}
+@media(max-width:980px){.svc{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.svc,.head{grid-template-columns:1fr}}
+</style>
+<section class="band" id="services"><div class="wrap">
+  <div class="head">
+    <h2>Six ways I can help your business</h2>
+    <p>One person who covers AI, product and infrastructure, so you don't have to hire three freelancers and coordinate between them.</p>
+  </div>
+  <div class="svc" id="svc"></div>
+</div></section>
+
+<style>
+#work{background:var(--soft)}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:28px}
+.tabs button{font:600 14px Inter,sans-serif;min-height:44px;padding:0 18px;border-radius:999px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.tabs button[aria-pressed=true]{background:var(--navy);border-color:var(--navy);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.proj{background:var(--bg);border:1px solid var(--line);border-radius:22px;overflow:hidden;display:flex;flex-direction:column}
+.art{height:150px;background:var(--navy);position:relative;overflow:hidden}
+.art svg{position:absolute;inset:0;width:100%;height:100%}
+.pbody{padding:22px 24px 24px;display:flex;flex-direction:column;flex:1}
+.tag{font-size:13px;font-weight:600;color:var(--coral)}
+.proj h3{font-size:22px;margin:6px 0 10px}
+.proj dl{margin:0 0 14px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 12px;font-size:15px}
+.proj dt{font-weight:600}
+.proj dd{margin:0;color:var(--mut)}
+@media(max-width:760px){.grid{grid-template-columns:1fr}}
+@media(max-width:420px){.proj dl{grid-template-columns:1fr}.proj dd{margin-bottom:6px}}
+</style>
+<section class="band" id="work"><div class="wrap">
+  <div class="head">
+    <h2>Real products, running in production</h2>
+    <p>Selected work from UrduX, LinkInLegal and client projects. Client names appear only where the work is already public.</p>
+  </div>
+  <div class="tabs" id="tabs" role="toolbar" aria-label="Filter projects"></div>
+  <div class="grid" id="grid"></div>
+</div></section>
+
+<style>
+#research{background:var(--navy);color:#fff}
+.rgrid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,5vw,64px)}
+#research .lede{color:#cbd5e1}
+.edu{margin-top:28px;display:grid;gap:12px}
+.edu div{padding:14px 18px;border-radius:14px;background:#ffffff0d;border:1px solid #ffffff1a}
+.edu b{display:block}
+.edu span{color:#94a3b8;font-size:14px}
+.pubs{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.pubs li{padding:16px 18px;border-left:3px solid var(--sky);background:#ffffff08;border-radius:0 12px 12px 0;font-size:15px}
+.pubs em{color:#94a3b8;font-style:normal;display:block;font-size:14px;margin-top:4px}
+#research .b2{color:#fff;margin-top:22px}
+@media(max-width:860px){.rgrid{grid-template-columns:1fr}}
+</style>
+<section class="band" id="research"><div class="wrap rgrid">
+  <div>
+    <h2>Research behind the products</h2>
+    <p class="lede">I have spent two decades on Urdu and low-resource language AI. My datasets and models for Roman-Urdu and Urdu are used as benchmarks by other research groups, including a DFKI team at a NAACL 2025 workshop. That depth is why my voice agents handle code-switched Urdu-English that off-the-shelf systems struggle with.</p>
+    <div class="edu">
+      <div><b>PhD, Computer Science (AI)</b><span>FAST-NUCES Islamabad, 2021</span></div>
+      <div><b>MS, Computer Science</b><span>LUMS, 2005</span></div>
+      <div><b>Assistant Professor</b><span>FAST-NUCES Islamabad, since 2007</span></div>
+    </div>
+  </div>
+  <div>
+    <ul class="pubs">
+      <li>Roman-Urdu-Parl: Roman-Urdu and Urdu parallel corpus for Urdu language understanding<em>ACM Transactions on Asian and Low-Resource Language Information Processing, 2021</em></li>
+      <li>Deep learning-based Roman-Urdu to Urdu transliteration<em>International Journal of Pattern Recognition and Artificial Intelligence, 2021</em></li>
+      <li>Neural encoder-decoder based Urdu conversational agent<em>IEEE UEMCON, 2018</em></li>
+      <li>Sequence to sequence networks for Roman-Urdu to Urdu transliteration<em>IEEE INMIC, 2017</em></li>
+      <li>A multilingual dataset (MultiMWP) and benchmark for math word problem generation<em>IEEE/ACM Transactions on Audio, Speech, and Language Processing, 2025</em></li>
+    </ul>
+    <a class="btn b2" href="https://scholar.google.com/citations?user=1GUL_Y0AAAAJ&amp;hl=en">All publications on Google Scholar</a>
+  </div>
+</div></section>
+
+<style>
+.route{position:relative;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:18px;margin-top:8px}
+.route::before{content:"";position:absolute;left:4%;right:4%;top:23px;height:4px;border-radius:2px;background:linear-gradient(90deg,var(--navy),var(--coral))}
+.stop{position:relative}
+.dot{width:50px;height:50px;border-radius:50%;background:var(--bg);border:4px solid var(--navy);display:grid;place-items:center;margin-bottom:16px}
+.stop:last-child .dot{border-color:var(--coral)}
+.dot svg{width:22px;height:22px;stroke:var(--ink);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.stop h3{font-size:19px}
+.stop p{color:var(--mut);font-size:15px;margin:6px 0 0}
+@media(max-width:860px){.route{grid-template-columns:1fr;gap:22px}.route::before{left:23px;right:auto;top:10px;bottom:10px;width:4px;height:auto;background:linear-gradient(180deg,var(--navy),var(--coral))}.stop{display:grid;grid-template-columns:50px minmax(0,1fr);gap:0 18px}.dot{margin:0;grid-row:span 2}}
+</style>
+<section class="band" id="process"><div class="wrap">
+  <div class="head">
+    <h2>How a project runs with me</h2>
+    <p>Clear milestones, regular updates and documented handover, so you always know where your project stands.</p>
+  </div>
+  <div class="route" id="route"></div>
+</div></section>
+
+<style>
+#contact{background:var(--coral);color:#1a0d08}
+.cgrid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:32px;align-items:center}
+#contact h2{font-size:clamp(32px,4.4vw,52px)}
+#contact p{font-size:18px;max-width:52ch;margin:14px 0 0}
+.cards{display:grid;gap:12px}
+.cl{display:flex;justify-content:space-between;align-items:center;gap:12px;background:#fff;color:#0f172a;text-decoration:none;padding:16px 20px;border-radius:16px;font-weight:600;min-height:60px;transition:transform .15s}
+.cl:hover{transform:translateX(4px)}
+.cl small{display:block;font-weight:400;color:#64748b;font-size:14px;overflow-wrap:anywhere}
+.cl.main{background:var(--navy);color:#fff}
+.cl.main small{color:#cbd5e1}
+@media(max-width:760px){.cgrid{grid-template-columns:1fr}}
+footer{background:var(--navy);color:#94a3b8;font-size:14px;padding:22px max(5vw,16px)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+footer a{color:#cbd5e1}
+</style>
+<section class="band" id="contact"><div class="wrap cgrid">
+  <div>
+    <h2>Have something in mind? Let's build it.</h2>
+    <p>Send me a message on Upwork with what you're trying to build, even if it's only an idea. I'll reply with a suggested approach and timeline, not just a quote.</p>
+  </div>
+  <div class="cards">
+    <a class="cl main js-upwork" href="https://www.upwork.com/"><span>Message me on Upwork<small>Fastest reply, secure payments</small></span><span aria-hidden="true">→</span></a>
+    <a class="cl js-linkedin" href="https://www.linkedin.com/"><span>LinkedIn<small>15,600+ followers</small></span><span aria-hidden="true">→</span></a>
+    <a class="cl" href="https://www.urdux.tech/"><span>UrduX<small>urdux.tech</small></span><span aria-hidden="true">→</span></a>
+  </div>
+</div></section>
+<footer><div class="wrap"><span>© <span id="yr"></span> Dr Mehreen Alam · Islamabad, Pakistan</span><a href="#top">Back to top</a></div></footer>
+
+<script>
+{
+const LINKS={upwork:"https://www.upwork.com/freelancers/~0123d9e8fe4b15bcd6",linkedin:"https://www.linkedin.com/in/dr-mehreen-alam-5a1b9720/"};
+document.querySelectorAll('.js-upwork').forEach(a=>a.href=LINKS.upwork);
+document.querySelectorAll('.js-linkedin').forEach(a=>a.href=LINKS.linkedin);
+document.getElementById('yr').textContent=new Date().getFullYear();
+
+const wave=document.getElementById('wave');
+wave.innerHTML=Array.from({length:28},(_,i)=>`<i style="animation-delay:${(i*37%11)/10}s;height:${20+(i*53%60)}%"></i>`).join('');
+
+const tools=["OpenAI","Claude","Gemini","LangChain","RAG","MongoDB Atlas Vector Search","FastAPI","Node.js","React","Next.js","Docker","AWS","Google Cloud","WhatsApp Cloud API","Meta Graph API","Shopify","Speech-to-text","Text-to-speech"];
+document.getElementById('track').innerHTML=[...tools,...tools].map(t=>`<span>${t}</span>`).join('');
+
+const I={
+ chat:'<path d="M4 5h16v11H9l-5 4z"/><path d="M8 9h8M8 12h5"/>',
+ mic:'<rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/>',
+ layers:'<path d="M12 3 3 8l9 5 9-5z"/><path d="m3 13 9 5 9-5"/>',
+ code:'<path d="m8 8-5 4 5 4M16 8l5 4-5 4M14 5l-4 14"/>',
+ cloud:'<path d="M7 18h10a4 4 0 0 0 .5-8A6 6 0 0 0 6 9a4.5 4.5 0 0 0 1 9z"/>',
+ bolt:'<path d="M13 3 4 14h7l-1 7 9-11h-7z"/>',
+ search:'<circle cx="11" cy="11" r="6"/><path d="m20 20-4-4"/>',
+ map:'<path d="M4 6h16M4 12h10M4 18h7"/>',
+ rocket:'<path d="M5 15c-1 2-1 4-1 4s2 0 4-1M14 4c3 0 6 3 6 6l-8 8-6-6z"/><circle cx="15" cy="9" r="1.5"/>',
+ check:'<path d="m5 12 4 4 10-10"/>'
+};
+const svg=k=>`<svg viewBox="0 0 24 24" aria-hidden="true">${I[k]}</svg>`;
+
+const services=[
+ {i:"chat",t:"AI chatbots and RAG assistants",d:"Chatbots that answer from your own documents and website, grounded in your content instead of guesses.",b:["Website, WhatsApp, Instagram and Messenger","Human handover when the bot is unsure","English, Urdu and regional languages"],x:["RAG","LangChain","OpenAI","MongoDB Vector Search"]},
+ {i:"mic",t:"Voice AI agents",d:"Phone and voice assistants that book appointments, answer questions and qualify leads around the clock.",b:["Streaming speech-to-text, LLM and text-to-speech","Function calling for bookings and lookups","Code-switched Urdu-English speech"],x:["STT / TTS","LLMs","Function calling"]},
+ {i:"layers",t:"SaaS MVP development",d:"From idea to a product with real users: accounts, billing, dashboards and an admin layer.",b:["Multi-tenant architecture","Usage-based pricing and plans","Super-admin and analytics"],x:["Node.js","React","MongoDB Atlas","Docker"]},
+ {i:"code",t:"Full stack web development",d:"Clean, documented web apps and APIs that your team can understand and extend.",b:["React and Next.js front ends","FastAPI and Node.js REST APIs","Authentication and role-based access"],x:["React","Next.js","FastAPI","OpenAPI"]},
+ {i:"cloud",t:"DevOps and cloud deployment",d:"Production setups that stay up under load and don't waste money.",b:["Docker, reverse proxy and automatic SSL","Queues and dead-letter queues for heavy jobs","Monitoring, alarms and post-mortems"],x:["AWS","Google Cloud","Docker","Caddy"]},
+ {i:"bolt",t:"AI automation and integrations",d:"AI working inside the tools you already use, connected through secure, event-driven workflows.",b:["WhatsApp Cloud API with Embedded Signup","Shopify apps and Admin API","Webhooks and custom API integrations"],x:["WhatsApp API","Shopify","Meta","Webhooks"]}
+];
+document.getElementById('svc').innerHTML=services.map(s=>`<article class="card"><div class="ico">${svg(s.i)}</div><h3>${s.t}</h3><p>${s.d}</p><ul>${s.b.map(x=>`<li>${x}</li>`).join('')}</ul><div class="tech">${s.x.map(x=>`<span>${x}</span>`).join('')}</div></article>`).join('');
+
+const cats=["All work","Chatbots","Voice AI","SaaS","Full stack","DevOps","Automation"];
+const art={
+ chat:`<svg viewBox="0 0 400 150" preserveAspectRatio="xMidYMid slice"><rect x="40" y="28" width="180" height="34" rx="12" fill="#1e293b"/><rect x="180" y="74" width="190" height="34" rx="12" fill="#7dd3fc"/><rect x="60" y="40" width="110" height="8" rx="4" fill="#475569"/><rect x="198" y="86" width="140" height="8" rx="4" fill="#0f172a" opacity=".5"/><circle cx="30" cy="118" r="5" fill="#ff6b4a"/><circle cx="46" cy="118" r="5" fill="#ff6b4a" opacity=".6"/><circle cx="62" cy="118" r="5" fill="#ff6b4a" opacity=".3"/></svg>`,
+ voice:`<svg viewBox="0 0 400 150" preserveAspectRatio="xMidYMid slice">${Array.from({length:40},(_,i)=>{const h=12+Math.abs(Math.sin(i*.55))*80*(i%3?1:.6);return `<rect x="${12+i*9.5}" y="${75-h/2}" width="5" height="${h}" rx="2.5" fill="${i>14&&i<26?'#ff6b4a':'#7dd3fc'}"/>`}).join('')}</svg>`,
+ saas:`<svg viewBox="0 0 400 150" preserveAspectRatio="xMidYMid slice"><rect x="40" y="20" width="320" height="140" rx="12" fill="#1e293b"/><rect x="40" y="20" width="70" height="140" fill="#16213a"/><rect x="128" y="38" width="66" height="40" rx="8" fill="#7dd3fc"/><rect x="204" y="38" width="66" height="40" rx="8" fill="#334155"/><rect x="280" y="38" width="62" height="40" rx="8" fill="#ff6b4a"/><path d="M128 130 C170 100 210 120 250 95 S320 90 342 100" stroke="#7dd3fc" stroke-width="4" fill="none"/></svg>`,
+ cloud:`<svg viewBox="0 0 400 150" preserveAspectRatio="xMidYMid slice">${[0,1,2].map(i=>`<rect x="${60+i*100}" y="40" width="80" height="70" rx="10" fill="#1e293b"/><rect x="${72+i*100}" y="54" width="56" height="8" rx="4" fill="#7dd3fc"/><rect x="${72+i*100}" y="70" width="40" height="8" rx="4" fill="#475569"/><circle cx="${120+i*100}" cy="96" r="5" fill="${i==2?'#ff6b4a':'#4ade80'}"/>`).join('')}<path d="M140 75h20M240 75h20" stroke="#7dd3fc" stroke-width="3"/></svg>`,
+ bolt:`<svg viewBox="0 0 400 150" preserveAspectRatio="xMidYMid slice"><circle cx="200" cy="75" r="30" fill="#ff6b4a"/>${[[80,40],[80,110],[320,40],[320,110]].map(([x,y])=>`<path d="M200 75 L${x} ${y}" stroke="#334155" stroke-width="3"/><circle cx="${x}" cy="${y}" r="18" fill="#1e293b" stroke="#7dd3fc" stroke-width="3"/>`).join('')}<circle cx="200" cy="75" r="30" fill="#ff6b4a"/></svg>`,
+ book:`<svg viewBox="0 0 400 150" preserveAspectRatio="xMidYMid slice">${Array.from({length:6},(_,i)=>`<rect x="${60+i*48}" y="${30+(i%2)*10}" width="36" height="${100-(i%2)*10}" rx="4" fill="${i==2?'#ff6b4a':i%2?'#334155':'#1e293b'}"/><rect x="${66+i*48}" y="50" width="24" height="4" rx="2" fill="#7dd3fc"/>`).join('')}</svg>`
+};
+const projects=[
+ {a:"saas",c:["SaaS","Chatbots","Full stack"],tag:"SaaS · UrduX",t:"Answero: omnichannel AI customer support",p:"Small businesses in Pakistan miss customer messages across WhatsApp, Instagram and their websites.",bu:"A multi-tenant SaaS with one AI agent across WhatsApp, Instagram, Facebook, website chat and voice, with human handover, analytics and tiered pricing.",r:"Live with Brand City as the pilot customer, supporting 7 languages including Urdu, Roman Urdu, Punjabi, Sindhi, Pashto and Balochi.",x:["Node.js","React","MongoDB Atlas","OpenAI","Google Cloud"]},
+ {a:"voice",c:["Voice AI"],tag:"Voice AI · Healthcare",t:"Urdu voice agents for healthcare",p:"Healthcare call lines receive high volumes of routine patient questions in Urdu.",bu:"Urdu voice bots that understand callers and answer routine queries, so staff can focus on patients.",r:"Delivered for enterprise client MediQ / Jazz Apna Clinic.",x:["Speech-to-text","LLM","Text-to-speech"]},
+ {a:"voice",c:["Voice AI"],tag:"Voice AI · Fintech",t:"Conversational voice assistant for banking",p:"Banks need customers to get answers by voice, in the language they actually speak.",bu:"A voice conversational agent for banking use cases, handling customer queries through natural speech.",r:"Built as a working fintech demo for banking partners.",x:["Voice pipeline","LLM","Function calling"]},
+ {a:"cloud",c:["DevOps","Chatbots"],tag:"Legal tech · CTO",t:"LinkInLegal: AI platform for legal firms",p:"Large volumes of legal documents had to be vectorised for AI search without the pipeline falling over.",bu:"Document vectorisation and semantic search on MongoDB Atlas, with a queue-based processing pipeline on AWS.",r:"Recovered a large processing backlog by scaling workers, then added CloudWatch alarms and dead-letter-queue monitoring to prevent repeats.",x:["AWS EC2 / S3 / SQS","CloudWatch","MongoDB Atlas","Docker"]},
+ {a:"chat",c:["Chatbots","Automation"],tag:"Chatbot · WhatsApp",t:"WhatsApp RAG assistant",p:"A business wanted instant, accurate WhatsApp replies from its own PDFs and website.",bu:"A Python FastAPI service on the WhatsApp Business API with a retrieval pipeline over PDF and website knowledge.",r:"Customers get answers grounded in the business's own content, around the clock.",x:["FastAPI","WhatsApp API","RAG","Gemini"]},
+ {a:"bolt",c:["Automation","Full stack"],tag:"Integration · E-commerce",t:"Answero Shopify app and WhatsApp onboarding",p:"Merchants needed to add an AI agent to their store and connect their own WhatsApp number without technical help.",bu:"A Shopify app for one-click installation, plus WhatsApp Embedded Signup so each client connects its own number.",r:"Brings Answero to Shopify merchants through the Shopify App Store listing process.",x:["Shopify Admin API","WhatsApp Cloud API","Webhooks"]},
+ {a:"cloud",c:["DevOps"],tag:"Cloud · Migration",t:"Live SaaS migration from AWS to Google Cloud",p:"Hosting costs for a growing SaaS needed to come down without disrupting users.",bu:"Moved the backend, Shopify app and admin panel to Google Cloud, with Docker Compose, Caddy and automatic SSL, keeping the old servers for rollback.",r:"Production moved to a Mumbai region close to users in Pakistan.",x:["Google Cloud","AWS","Docker Compose","Caddy"]},
+ {a:"book",c:["Chatbots"],tag:"Research · Urdu NLP",t:"Roman-Urdu-Parl corpus and transliteration models",p:"Urdu speakers type in Roman script online, but there was little data to train models to understand it.",bu:"One of the largest Roman-Urdu and Urdu parallel corpora, plus some of the first neural transliteration models for the pair.",r:"Used as a benchmark by other research groups.",x:["Seq2seq","Deep learning","Corpus building"]}
+];
+let cur="All work";
+const tabs=document.getElementById('tabs'),grid=document.getElementById('grid');
+const render=()=>{
+ tabs.innerHTML=cats.map(c=>`<button type="button" data-c="${c}" aria-pressed="${c===cur}">${c}</button>`).join('');
+ grid.innerHTML=projects.filter(p=>cur==="All work"||p.c.includes(cur)).map(p=>`<article class="proj"><div class="art">${art[p.a]}</div><div class="pbody"><span class="tag">${p.tag}</span><h3>${p.t}</h3><dl><dt>Problem</dt><dd>${p.p}</dd><dt>Built</dt><dd>${p.bu}</dd><dt>Result</dt><dd>${p.r}</dd></dl><div class="tech">${p.x.map(x=>`<span>${x}</span>`).join('')}</div></div></article>`).join('');
+};
+tabs.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;cur=b.dataset.c;render();try{localStorage.setItem('pf-tab',cur)}catch(_){}});
+try{const s=localStorage.getItem('pf-tab');if(s&&cats.includes(s))cur=s}catch(_){}
+render();
+
+const steps=[
+ {i:"search",t:"Discovery",d:"A short call to understand your business problem, users and constraints."},
+ {i:"map",t:"Architecture",d:"A written plan: the right models, stack, milestones and cost estimate."},
+ {i:"code",t:"Build",d:"Development in milestones, with a demo and update at the end of each one."},
+ {i:"rocket",t:"Deploy",d:"Production launch on the cloud with SSL, monitoring and backups."},
+ {i:"check",t:"Handover and support",d:"Documentation, a walkthrough call and support after launch."}
+];
+document.getElementById('route').innerHTML=steps.map(s=>`<div class="stop"><div class="dot">${svg(s.i)}</div><h3>${s.t}</h3><p>${s.d}</p></div>`).join('');
+}
+</script>
+</body>
+</html>
