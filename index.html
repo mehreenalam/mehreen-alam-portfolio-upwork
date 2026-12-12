@@ -6,7 +6,7 @@
 <title>Dr Mehreen Alam Portfolio</title>
 <meta name="claude:search" content="A one-page freelancer portfolio website for an AI engineer offering chatbots, voice agents, SaaS, full stack, DevOps and automation work. Visitors browse services, filter project case studies, read research credentials and follow links to Upwork, LinkedIn and the company site. Deep navy hero with a portrait and a live call transcript card, white service grid and a process route.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;700;800&family=Inter:wght@400;500;600&family=Noto+Nastaliq+Urdu:wght@400;600&display=swap" rel="stylesheet">
 <style>
 /* VOICE confident, senior, warm: a consultant's portfolio for Upwork clients
    IDEA a live AI call console: transcripts, waveforms and system routes from her own products
@@ -45,12 +45,13 @@ nav .wrap{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
 .links a{text-decoration:none;color:#cbd5e1;font-size:15px}
 .links a:hover{color:#fff}
 nav .btn{min-height:40px;padding:0 16px;font-size:14px}
-@media(max-width:760px){.links{display:none}nav .btn{margin-left:auto}}
+@media(max-width:1060px){.links{display:none}nav .btn{margin-left:auto}}
+@media(max-width:480px){.logo span{display:none}nav .btn{font-size:13px;padding:0 12px}}
 </style>
 <nav><div class="wrap">
   <a class="logo" href="#top">Dr Mehreen Alam<span>AI engineer</span></a>
-  <div class="links"><a href="#services">Services</a><a href="#work">Work</a><a href="#research">Research</a><a href="#process">Process</a><a href="#contact">Contact</a></div>
-  <a class="btn b1 js-upwork" href="https://www.upwork.com/">Hire me on Upwork</a>
+  <div class="links"><a href="#services">Services</a><a href="#stack">Stack</a><a href="#work">Work</a><a href="#research">Research</a><a href="#inside">How it works</a><a href="#process">Process</a><a href="#contact">Contact</a></div>
+  <a class="btn b1 js-upwork" href="https://www.upwork.com/freelancers/~0123d9e8fe4b15bcd6">Hire me on Upwork</a>
 </div></nav>
 
 <style>
@@ -80,6 +81,8 @@ nav .btn{min-height:40px;padding:0 16px;font-size:14px}
 .msg.u{background:#f1f5f9}
 .msg.a{background:#e0f2fe}
 .msg small{display:block;color:#64748b;font-size:11px;font-weight:600}
+.langs{display:flex;flex-wrap:wrap;gap:5px;margin-top:8px}
+.langs span{font-size:11px;font-weight:600;padding:2px 8px;border-radius:999px;background:#0f172a;color:#fff}
 .chip{position:absolute;top:6%;right:-6%;background:var(--coral);color:#fff;font-size:13px;font-weight:600;padding:8px 14px;border-radius:999px}
 @media(max-width:860px){.hgrid{grid-template-columns:1fr}.stage{justify-self:center;max-width:380px;margin:10px auto 32px}.call{left:-10px;width:86%}.chip{right:0}}
 @media(max-width:600px){.stage{max-width:none;padding:0 4px}.call{left:-4px;bottom:-24px}.hero .text{display:contents}.hgrid{display:flex;flex-direction:column;align-items:stretch}.stage{order:2}.cta{order:3}.stats{order:4}}
@@ -92,7 +95,7 @@ nav .btn{min-height:40px;padding:0 16px;font-size:14px}
       <p class="lede">PhD in Artificial Intelligence, Assistant Professor at FAST-NUCES and founder of UrduX. I design, build and deploy chatbots, voice agents and SaaS products end to end, from the first prototype to production on the cloud.</p>
     </div>
     <div class="cta">
-      <a class="btn b1 js-upwork" href="https://www.upwork.com/">View my Upwork profile</a>
+      <a class="btn b1 js-upwork" href="https://www.upwork.com/freelancers/~0123d9e8fe4b15bcd6">View my Upwork profile</a>
       <a class="btn b2" href="https://www.urdux.tech/">Visit UrduX</a>
     </div>
     <div class="stats">
@@ -108,8 +111,9 @@ nav .btn{min-height:40px;padding:0 16px;font-size:14px}
     <div class="call" aria-hidden="true">
       <div class="top"><span>Voice agent, live call</span><em>● 00:42</em></div>
       <div class="wave" id="wave"></div>
-      <div class="msg u"><small>Caller</small>Kal subah appointment mil sakti hai?</div>
-      <div class="msg a"><small>Agent</small>Ji, 10:30 available hai. Confirm kar doon?</div>
+      <div class="msg u"><small>Caller</small>Hi, can I book an appointment for tomorrow morning?</div>
+      <div class="msg a"><small>Agent</small>Of course. 10:30 is available. Shall I confirm it for you?</div>
+      <div class="langs"><span>English</span><span>Español</span><span>Arabic</span><span>Urdu</span></div>
     </div>
   </div>
 </div></header>
@@ -147,11 +151,38 @@ nav .btn{min-height:40px;padding:0 16px;font-size:14px}
 </div></section>
 
 <style>
+#stack{background:var(--navy);color:#fff}
+#stack .head p{color:#cbd5e1}
+.sgrid{columns:4 240px;column-gap:14px}
+.sg{break-inside:avoid;margin-bottom:14px}
+.sg{background:#ffffff0d;border:1px solid #ffffff1f;border-radius:18px;padding:18px}
+.sg h3{font-size:17px;margin-bottom:10px;color:var(--sky)}
+.sg div{display:flex;flex-wrap:wrap;gap:6px}
+.sg span{font-size:13px;padding:4px 10px;border-radius:999px;background:#ffffff14;border:1px solid #ffffff22}
+
+</style>
+<section class="band" id="stack"><div class="wrap">
+  <div class="head">
+    <h2>Platforms, tools and DevOps I work with</h2>
+    <p>Everything listed here is used in the products on this page, from the AI models to the servers they run on.</p>
+  </div>
+  <div class="sgrid" id="sgrid"></div>
+</div></section>
+<style>
 #work{background:var(--soft)}
 .tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:28px}
 .tabs button{font:600 14px Inter,sans-serif;min-height:44px;padding:0 18px;border-radius:999px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
 .tabs button[aria-pressed=true]{background:var(--navy);border-color:var(--navy);color:#fff}
-.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.grid{columns:2 380px;column-gap:20px}
+.grid .proj{break-inside:avoid;margin-bottom:20px;width:100%;display:flex}
+.badge{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:600;background:#fff7e6;color:#7a4b00;border:1px solid #f5d48a;border-radius:999px;padding:4px 12px;margin:-2px 0 12px;width:max-content;max-width:100%}
+.stars{color:#f5a623;letter-spacing:1px}
+.stk{margin:4px 0 4px;background:var(--soft);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.stk b{display:block;font-size:14px;margin-bottom:8px}
+.stk dl{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 14px;font-size:14px}
+.stk dt{font-weight:600;color:var(--ink)}
+.stk dd{margin:0;color:var(--mut)}
+@media(max-width:420px){.stk dl{grid-template-columns:1fr}.stk dd{margin-bottom:4px}}
 .proj{background:var(--bg);border:1px solid var(--line);border-radius:22px;overflow:hidden;display:flex;flex-direction:column}
 .art{height:150px;background:var(--navy);position:relative;overflow:hidden}
 .art svg{position:absolute;inset:0;width:100%;height:100%}
@@ -161,17 +192,45 @@ nav .btn{min-height:40px;padding:0 16px;font-size:14px}
 .proj dl{margin:0 0 14px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 12px;font-size:15px}
 .proj dt{font-weight:600}
 .proj dd{margin:0;color:var(--mut)}
+.art.shot{display:block;width:100%;height:220px;padding:0;border:0;cursor:zoom-in;background:#e9edf5}
+.art.shot img{width:100%;height:100%;object-fit:cover;object-position:var(--op,top left);transition:transform .4s}
+.art.shot:hover img{transform:scale(1.03)}
+.art.shot span{position:absolute;right:12px;bottom:12px;background:#0f172ae6;color:#fff;font-size:13px;font-weight:600;padding:6px 12px;border-radius:999px}
+.plinks{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px;padding-top:16px;border-top:1px solid var(--line)}
+.pl{display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:0 14px;border-radius:999px;font-size:14px;font-weight:600;text-decoration:none;border:1.5px solid var(--line)}
+.pl:hover{border-color:var(--ink)}
+.pl.go{background:var(--navy);border-color:var(--navy);color:#fff}
+.pl.vid{background:var(--coral);border-color:var(--coral);color:#fff}
 @media(max-width:760px){.grid{grid-template-columns:1fr}}
 @media(max-width:420px){.proj dl{grid-template-columns:1fr}.proj dd{margin-bottom:6px}}
+.lb{position:fixed;inset:0;z-index:50;background:#0b1120;display:none;flex-direction:column;padding:16px max(3vw,12px)}
+.lb.on{display:flex}
+.lbtop{display:flex;justify-content:space-between;align-items:center;color:#fff;gap:12px;margin-bottom:12px}
+.lbtop b{font-family:"Plus Jakarta Sans",Inter,sans-serif;font-size:18px}
+.lbbtn{min-width:44px;min-height:44px;border-radius:999px;border:1px solid #ffffff33;background:#ffffff14;color:#fff;font-size:18px;cursor:pointer}
+.lbtrack{flex:1;display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:16px;scrollbar-width:none}
+.lbtrack figure{flex:0 0 100%;scroll-snap-align:center;margin:0;display:flex;flex-direction:column;align-items:center;justify-content:center;min-width:0;overflow:auto}
+.lbtrack img,.lbtrack video{max-width:100%;max-height:calc(100svh - 170px);border-radius:12px;box-shadow:0 20px 50px #0008}
+.lbtrack figcaption{color:#cbd5e1;font-size:15px;margin-top:12px;text-align:center;max-width:70ch}
+.loomwrap{position:relative;width:min(100%,calc((100svh - 220px)*16/9));aspect-ratio:16/9;border-radius:12px;overflow:hidden;background:#000;box-shadow:0 20px 50px #0008}
+.loomwrap iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.loomthumb img{max-width:100%;max-height:calc(100svh - 230px);border-radius:12px}
+.loomlink{display:inline-flex;align-items:center;padding:0 18px;margin-top:12px;text-decoration:none;font-weight:600;font-size:15px}
+.lbnav{display:flex;justify-content:center;gap:12px;margin-top:10px;color:#94a3b8;align-items:center;font-size:14px}
 </style>
 <section class="band" id="work"><div class="wrap">
   <div class="head">
     <h2>Real products, running in production</h2>
-    <p>Selected work from UrduX, LinkInLegal and client projects. Client names appear only where the work is already public.</p>
+    <p>Selected work from UrduX, LinkInLegal and client projects. Screenshots use a real client account, with client details blurred.</p>
   </div>
   <div class="tabs" id="tabs" role="toolbar" aria-label="Filter projects"></div>
   <div class="grid" id="grid"></div>
 </div></section>
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-labelledby="lbtitle">
+  <div class="lbtop"><b id="lbtitle"></b><button type="button" class="lbbtn" id="lbclose" aria-label="Close">✕</button></div>
+  <div class="lbtrack" id="lbtrack"></div>
+  <div class="lbnav"><button type="button" class="lbbtn" id="lbprev" aria-label="Previous screenshot">‹</button><span id="lbcount"></span><button type="button" class="lbbtn" id="lbnext" aria-label="Next screenshot">›</button></div>
+</div>
 
 <style>
 #research{background:var(--navy);color:#fff}
@@ -190,7 +249,7 @@ nav .btn{min-height:40px;padding:0 16px;font-size:14px}
 <section class="band" id="research"><div class="wrap rgrid">
   <div>
     <h2>Research behind the products</h2>
-    <p class="lede">I have spent two decades on Urdu and low-resource language AI. My datasets and models for Roman-Urdu and Urdu are used as benchmarks by other research groups, including a DFKI team at a NAACL 2025 workshop. That depth is why my voice agents handle code-switched Urdu-English that off-the-shelf systems struggle with.</p>
+    <p class="lede">I have spent two decades on Urdu and low-resource language AI. My datasets and models for Roman-Urdu and Urdu are used as benchmarks by other research groups, including a DFKI team at a NAACL 2025 workshop. That depth in low-resource and mixed-language speech is why my voice agents handle accents and language switching that off-the-shelf systems struggle with.</p>
     <div class="edu">
       <div><b>PhD, Computer Science (AI)</b><span>FAST-NUCES Islamabad, 2021</span></div>
       <div><b>MS, Computer Science</b><span>LUMS, 2005</span></div>
@@ -206,6 +265,94 @@ nav .btn{min-height:40px;padding:0 16px;font-size:14px}
       <li>A multilingual dataset (MultiMWP) and benchmark for math word problem generation<em>IEEE/ACM Transactions on Audio, Speech, and Language Processing, 2025</em></li>
     </ul>
     <a class="btn b2" href="https://scholar.google.com/citations?user=1GUL_Y0AAAAJ&amp;hl=en">All publications on Google Scholar</a>
+  </div>
+</div></section>
+
+<style>
+#inside{background:var(--soft)}
+.ugrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;margin-top:8px}
+.panel{background:var(--bg);border:1px solid var(--line);border-radius:22px;padding:24px}
+.panel h3{font-size:21px}
+.panel>p{color:var(--mut);font-size:15px;margin:6px 0 16px}
+.ur{font-family:"Noto Nastaliq Urdu",serif;direction:rtl;line-height:2.1;font-size:18px}
+.corp{width:100%;border-collapse:collapse;font-size:15px}
+.corp th{text-align:left;font-size:13px;color:var(--mut);font-weight:600;padding:0 10px 8px;border-bottom:2px solid var(--ink)}
+.corp th.r{text-align:right}
+.corp td{padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:middle}
+.corp td.ur{text-align:right;white-space:nowrap}
+.corp .en{color:var(--mut)}
+.var{display:inline-block;font-size:12px;font-weight:600;color:var(--coral);margin-left:6px}
+.cstats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:18px}
+.cstats div{background:var(--soft);border-radius:14px;padding:12px 14px}
+.cstats b{display:block;font-family:"Plus Jakarta Sans",Inter,sans-serif;font-size:24px}
+.cstats span{font-size:13px;color:var(--mut)}
+.note{font-size:13px;color:var(--mut);margin:12px 0 0}
+.ex{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+.ex button{font:600 14px Inter,sans-serif;min-height:40px;padding:0 14px;border-radius:999px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.ex button[aria-pressed=true]{background:var(--navy);border-color:var(--navy);color:#fff}
+.flow{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:10px;align-items:center}
+.stack2{display:grid;gap:6px}
+.stack2 small{font-size:12px;font-weight:600;color:var(--mut)}
+.toks{display:flex;flex-wrap:wrap;gap:6px}
+.tok{padding:6px 10px;border-radius:10px;font-size:15px;border:1.5px solid var(--line);background:var(--soft);transition:background .2s,border-color .2s}
+.toks.out{flex-direction:row-reverse;justify-content:flex-start}
+.toks.out .tok{font-family:"Noto Nastaliq Urdu",serif;cursor:pointer;line-height:1.9;padding:2px 10px}
+.tok.hot{background:var(--coral);border-color:var(--coral);color:#fff}
+.tok.sel{border-color:var(--navy);box-shadow:0 0 0 2px var(--navy)}
+.engine{display:grid;gap:6px;justify-items:center;text-align:center}
+.box{background:var(--navy);color:#fff;border-radius:12px;padding:8px 12px;font-size:13px;font-weight:600;min-width:120px}
+.box.att{background:var(--coral)}
+.arr{color:var(--mut);font-size:16px;line-height:1}
+.hm{margin-top:18px;overflow-x:auto}
+.hmg{display:grid;gap:3px;min-width:320px}
+.hmg .lab{font-size:13px;color:var(--mut);display:flex;align-items:center;justify-content:center;text-align:center;padding:2px}
+.hmg .lab.ur{font-size:15px;justify-content:flex-end;line-height:1.8;color:var(--ink)}
+.cell{border-radius:6px;min-height:34px;display:flex;align-items:center;justify-content:center;font-size:12px;font-variant-numeric:tabular-nums;color:var(--ink)}
+.cell.hi{color:#fff}
+.steps3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:18px}
+.steps3 div{font-size:14px;color:var(--mut)}
+.steps3 b{display:block;color:var(--ink);font-size:15px;margin-bottom:2px}
+@media(max-width:900px){.ugrid{grid-template-columns:1fr}}
+@media(max-width:560px){.flow{grid-template-columns:1fr}.engine{display:flex;flex-wrap:wrap;align-items:center;justify-content:center}.engine .box{min-width:0;padding:6px 10px}.engine .arr{transform:rotate(-90deg)}.steps3,.cstats{grid-template-columns:1fr}.corp td.en,.corp th.en{display:none}}
+</style>
+<section class="band" id="inside"><div class="wrap">
+  <div class="head">
+    <h2>Inside the research: teaching machines to read Roman Urdu</h2>
+    <p>Millions of people type Urdu in English letters, with no fixed spelling. My work built the data and the models that convert it back to Urdu script, the same foundations my voice and chat agents use today.</p>
+  </div>
+  <div class="ugrid">
+    <div class="panel">
+      <h3>Roman-Urdu-Parl: a parallel corpus</h3>
+      <p>Each entry pairs a sentence as people type it in Roman script with the same sentence in Urdu script. The same word is often spelled several ways, which is what makes the task hard.</p>
+      <div class="scroll"><table class="corp">
+        <thead><tr><th>Roman Urdu (as typed)</th><th class="r">Urdu script</th><th class="en">Meaning</th></tr></thead>
+        <tbody id="corp"></tbody>
+      </table></div>
+      <div class="cstats">
+        <div><b>6.37M</b><span>sentence pairs</span></div>
+        <div><b>2</b><span>scripts aligned line by line</span></div>
+        <div><b>Benchmark</b><span>used by other research groups</span></div>
+      </div>
+      <p class="note">Example rows written in the style of the corpus for illustration.</p>
+    </div>
+    <div class="panel">
+      <h3>Seq2seq with attention, step by step</h3>
+      <p>An encoder reads the Roman-Urdu sentence, a decoder writes it in Urdu script, and attention tells the decoder which input word to look at for each word it writes. Tap an Urdu word to see where it looked.</p>
+      <div class="ex" id="ex" role="toolbar" aria-label="Choose an example sentence"></div>
+      <div class="flow">
+        <div class="stack2"><small>Input: Roman Urdu</small><div class="toks" id="inT"></div></div>
+        <div class="engine" aria-hidden="true"><div class="box">Encoder</div><div class="arr">↓</div><div class="box att">Attention</div><div class="arr">↓</div><div class="box">Decoder</div></div>
+        <div class="stack2"><small style="text-align:right">Output: Urdu script</small><div class="toks out" id="outT"></div></div>
+      </div>
+      <div class="hm"><div class="hmg" id="hm"></div></div>
+      <p class="note" id="en"></p>
+      <div class="steps3">
+        <div><b>Encode</b>Each Roman word becomes a vector that carries its meaning in context.</div>
+        <div><b>Attend</b>For every output word, the model weighs all input words and focuses on the relevant ones.</div>
+        <div><b>Decode</b>The decoder writes Urdu one word at a time, using that focus.</div>
+      </div>
+      <p class="note">Attention weights are illustrative.</p>
+    </div>
   </div>
 </div></section>
 
@@ -250,8 +397,8 @@ footer a{color:#cbd5e1}
     <p>Send me a message on Upwork with what you're trying to build, even if it's only an idea. I'll reply with a suggested approach and timeline, not just a quote.</p>
   </div>
   <div class="cards">
-    <a class="cl main js-upwork" href="https://www.upwork.com/"><span>Message me on Upwork<small>Fastest reply, secure payments</small></span><span aria-hidden="true">→</span></a>
-    <a class="cl js-linkedin" href="https://www.linkedin.com/"><span>LinkedIn<small>15,600+ followers</small></span><span aria-hidden="true">→</span></a>
+    <a class="cl main js-upwork" href="https://www.upwork.com/freelancers/~0123d9e8fe4b15bcd6"><span>Message me on Upwork<small>Fastest reply, secure payments</small></span><span aria-hidden="true">→</span></a>
+    <a class="cl js-linkedin" href="https://www.linkedin.com/in/dr-mehreen-alam-5a1b9720/"><span>LinkedIn<small>15,600+ followers</small></span><span aria-hidden="true">→</span></a>
     <a class="cl" href="https://www.urdux.tech/"><span>UrduX<small>urdux.tech</small></span><span aria-hidden="true">→</span></a>
   </div>
 </div></section>
@@ -285,9 +432,9 @@ const I={
 const svg=k=>`<svg viewBox="0 0 24 24" aria-hidden="true">${I[k]}</svg>`;
 
 const services=[
- {i:"chat",t:"AI chatbots and RAG assistants",d:"Chatbots that answer from your own documents and website, grounded in your content instead of guesses.",b:["Website, WhatsApp, Instagram and Messenger","Human handover when the bot is unsure","English, Urdu and regional languages"],x:["RAG","LangChain","OpenAI","MongoDB Vector Search"]},
- {i:"mic",t:"Voice AI agents",d:"Phone and voice assistants that book appointments, answer questions and qualify leads around the clock.",b:["Streaming speech-to-text, LLM and text-to-speech","Function calling for bookings and lookups","Code-switched Urdu-English speech"],x:["STT / TTS","LLMs","Function calling"]},
- {i:"layers",t:"SaaS MVP development",d:"From idea to a product with real users: accounts, billing, dashboards and an admin layer.",b:["Multi-tenant architecture","Usage-based pricing and plans","Super-admin and analytics"],x:["Node.js","React","MongoDB Atlas","Docker"]},
+ {i:"chat",t:"AI chatbots and RAG assistants",d:"Chatbots that answer from your own documents and website, grounded in your content instead of guesses.",b:["Website, WhatsApp, Instagram and Messenger","Human handover when the bot is unsure","English, Spanish, Arabic, Urdu and more"],x:["RAG","LangChain","OpenAI","MongoDB Vector Search"]},
+ {i:"mic",t:"Voice AI agents",d:"Phone and voice assistants that book appointments, answer questions and qualify leads around the clock.",b:["Streaming speech-to-text, LLM and text-to-speech","Function calling for bookings and lookups","English, Spanish, Arabic and mixed-language callers"],x:["STT / TTS","LLMs","Function calling"]},
+ {i:"layers",t:"SaaS MVP development",d:"From idea to a product with real users: accounts, billing, dashboards and an admin layer.",b:["Multi-tenant architecture","Usage-based pricing and plans","Super-admin and analytics"],x:["Node.js","React","MongoDB Atlas","Docker","Google Cloud"]},
  {i:"code",t:"Full stack web development",d:"Clean, documented web apps and APIs that your team can understand and extend.",b:["React and Next.js front ends","FastAPI and Node.js REST APIs","Authentication and role-based access"],x:["React","Next.js","FastAPI","OpenAPI"]},
  {i:"cloud",t:"DevOps and cloud deployment",d:"Production setups that stay up under load and don't waste money.",b:["Docker, reverse proxy and automatic SSL","Queues and dead-letter queues for heavy jobs","Monitoring, alarms and post-mortems"],x:["AWS","Google Cloud","Docker","Caddy"]},
  {i:"bolt",t:"AI automation and integrations",d:"AI working inside the tools you already use, connected through secure, event-driven workflows.",b:["WhatsApp Cloud API with Embedded Signup","Shopify apps and Admin API","Webhooks and custom API integrations"],x:["WhatsApp API","Shopify","Meta","Webhooks"]}
@@ -304,24 +451,95 @@ const art={
  book:`<svg viewBox="0 0 400 150" preserveAspectRatio="xMidYMid slice">${Array.from({length:6},(_,i)=>`<rect x="${60+i*48}" y="${30+(i%2)*10}" width="36" height="${100-(i%2)*10}" rx="4" fill="${i==2?'#ff6b4a':i%2?'#334155':'#1e293b'}"/><rect x="${66+i*48}" y="50" width="24" height="4" rx="2" fill="#7dd3fc"/>`).join('')}</svg>`
 };
 const projects=[
- {a:"saas",c:["SaaS","Chatbots","Full stack"],tag:"SaaS · UrduX",t:"Answero: omnichannel AI customer support",p:"Small businesses in Pakistan miss customer messages across WhatsApp, Instagram and their websites.",bu:"A multi-tenant SaaS with one AI agent across WhatsApp, Instagram, Facebook, website chat and voice, with human handover, analytics and tiered pricing.",r:"Live with Brand City as the pilot customer, supporting 7 languages including Urdu, Roman Urdu, Punjabi, Sindhi, Pashto and Balochi.",x:["Node.js","React","MongoDB Atlas","OpenAI","Google Cloud"]},
- {a:"voice",c:["Voice AI"],tag:"Voice AI · Healthcare",t:"Urdu voice agents for healthcare",p:"Healthcare call lines receive high volumes of routine patient questions in Urdu.",bu:"Urdu voice bots that understand callers and answer routine queries, so staff can focus on patients.",r:"Delivered for enterprise client MediQ / Jazz Apna Clinic.",x:["Speech-to-text","LLM","Text-to-speech"]},
- {a:"voice",c:["Voice AI"],tag:"Voice AI · Fintech",t:"Conversational voice assistant for banking",p:"Banks need customers to get answers by voice, in the language they actually speak.",bu:"A voice conversational agent for banking use cases, handling customer queries through natural speech.",r:"Built as a working fintech demo for banking partners.",x:["Voice pipeline","LLM","Function calling"]},
- {a:"cloud",c:["DevOps","Chatbots"],tag:"Legal tech · CTO",t:"LinkInLegal: AI platform for legal firms",p:"Large volumes of legal documents had to be vectorised for AI search without the pipeline falling over.",bu:"Document vectorisation and semantic search on MongoDB Atlas, with a queue-based processing pipeline on AWS.",r:"Recovered a large processing backlog by scaling workers, then added CloudWatch alarms and dead-letter-queue monitoring to prevent repeats.",x:["AWS EC2 / S3 / SQS","CloudWatch","MongoDB Atlas","Docker"]},
- {a:"chat",c:["Chatbots","Automation"],tag:"Chatbot · WhatsApp",t:"WhatsApp RAG assistant",p:"A business wanted instant, accurate WhatsApp replies from its own PDFs and website.",bu:"A Python FastAPI service on the WhatsApp Business API with a retrieval pipeline over PDF and website knowledge.",r:"Customers get answers grounded in the business's own content, around the clock.",x:["FastAPI","WhatsApp API","RAG","Gemini"]},
- {a:"bolt",c:["Automation","Full stack"],tag:"Integration · E-commerce",t:"Answero Shopify app and WhatsApp onboarding",p:"Merchants needed to add an AI agent to their store and connect their own WhatsApp number without technical help.",bu:"A Shopify app for one-click installation, plus WhatsApp Embedded Signup so each client connects its own number.",r:"Brings Answero to Shopify merchants through the Shopify App Store listing process.",x:["Shopify Admin API","WhatsApp Cloud API","Webhooks"]},
- {a:"cloud",c:["DevOps"],tag:"Cloud · Migration",t:"Live SaaS migration from AWS to Google Cloud",p:"Hosting costs for a growing SaaS needed to come down without disrupting users.",bu:"Moved the backend, Shopify app and admin panel to Google Cloud, with Docker Compose, Caddy and automatic SSL, keeping the old servers for rollback.",r:"Production moved to a Mumbai region close to users in Pakistan.",x:["Google Cloud","AWS","Docker Compose","Caddy"]},
- {a:"book",c:["Chatbots"],tag:"Research · Urdu NLP",t:"Roman-Urdu-Parl corpus and transliteration models",p:"Urdu speakers type in Roman script online, but there was little data to train models to understand it.",bu:"One of the largest Roman-Urdu and Urdu parallel corpora, plus some of the first neural transliteration models for the pair.",r:"Used as a benchmark by other research groups.",x:["Seq2seq","Deep learning","Corpus building"]}
+ {a:"saas",c:["SaaS","Chatbots","Full stack"],tag:"SaaS · UrduX",img:"shots/answero-dashboard.jpg",s:[["shots/answero-dashboard.jpg","Client dashboard: setup progress, connected website, knowledge chunks and a live test of the trained assistant."],["shots/answero-conversations.jpg","Conversation inbox across website and Instagram: answers grounded in the business’s own content, mixed-language replies, session details and internal notes."],["shots/answero-knowledge.jpg","Knowledge base: the RAG pipeline scrapes the website, splits it into chunks and indexes them for retrieval. Documents and text can be added too."],["shots/answero-channels.jpg","Instagram and Messenger channels: businesses connect their Instagram account in one click through Meta, and Answero replies to direct messages from the same knowledge as the website widget."],["shots/answero-chat-design.jpg","No-code chat designer with live preview: branding, welcome message, quick questions, lead capture and auto style matching."],["shots/answero-usage.jpg","Usage analytics: questions answered, conversations, token-metered usage and daily activity."],["shots/answero-plans.jpg","Self-serve subscription plans with usage-based limits and online payments."]],t:"Answero: omnichannel AI customer support",p:"Small businesses in Pakistan miss customer messages across WhatsApp, Instagram and their websites.",bu:"A multi-tenant SaaS built on a RAG pipeline: it scrapes a business's website and documents, chunks and embeds them into MongoDB Atlas Vector Search, and answers through OpenAI. One agent serves WhatsApp, Instagram, Facebook, website chat and voice, with human handover, a no-code chat designer, analytics and token-metered billing.",r:"Live with Brand City as the pilot customer, supporting 7 languages, including English and Urdu.",x:["RAG","MongoDB Atlas Vector Search","OpenAI","Node.js","React","Google Cloud (GCP)","Docker","AWS S3","Meta Graph API","PayFast"],l:[["Visit Answero","https://answero.urdux.tech/"],["On Shopify App Store","https://apps.shopify.com/answero"],["See it live on Brand City","https://brandcity.com.pk/"]]},
+ {a:"bolt",c:["Automation","Full stack","SaaS"],tag:"Shopify app · Live",badge:"5.0 on the Shopify App Store (1 review)",img:"shots/shopify-listing.jpg",s:[["shots/shopify-listing.jpg","Answero’s live listing on the Shopify App Store: an AI shopping assistant that answers customers 24/7 from the store’s own content."],["shots/shopify-storefront.jpg","Answero on a Shopify storefront: answering product questions with prices, stock status, product photos and links."],["shots/shopify-admin-installed.jpg","Installed in Shopify admin as a public app by Answero, managed from the merchant’s Apps settings."],["shots/shopify-pricing-reviews.jpg","Free and paid plans billed through Shopify, with a 5-star merchant review."]],t:"Answero on the Shopify App Store",p:"Shopify merchants lose sales when shoppers can’t get quick answers about products, stock, shipping and returns.",bu:"A Shopify app that adds Answero in one click. It syncs the full product catalog, pages and policies, answers shoppers in a storefront chat with product photos and links, understands text and voice notes in several languages, and also replies on Instagram and Messenger. Merchants review every conversation in Shopify admin.",r:"Live on the Shopify App Store since November 2026, rated 5.0 stars, with a free plan and paid plans from $9.50 to $39.50 a month.",x:["Shopify Admin API","Node.js","React","MongoDB Atlas"],l:[["View on Shopify App Store","https://apps.shopify.com/answero"]]},
+ {a:"cloud",c:["DevOps"],tag:"Cloud · Migration",img:"shots/migration-architecture.jpg",s:[["shots/migration-architecture.jpg","Architecture of the migration: the same Docker Compose stack behind a Caddy reverse proxy moved from AWS EC2 to a Google Cloud VM in Mumbai, with MongoDB Atlas and S3 unchanged. Diagram drawn for this portfolio."],["shots/migration-config.jpg","Simplified docker-compose and Caddyfile showing the containers, the reverse proxy routes and automatic HTTPS, plus the cut-over checklist."]],t:"Live SaaS migration from AWS to Google Cloud",p:"Hosting costs for a growing SaaS needed to come down without disrupting users.",bu:"Moved the backend, Shopify app and admin panel to Google Cloud, with Docker Compose, Caddy and automatic SSL, keeping the old servers for rollback.",r:"Production moved to a Mumbai region close to users in Pakistan.",x:["Google Cloud","AWS","Docker Compose","Caddy"]},
+ {a:"chat",c:["Chatbots","Automation"],tag:"Chatbot · WhatsApp",img:"shots/whatsapp-bot.jpg",s:[["shots/whatsapp-bot.jpg","The UrduX AI bot on WhatsApp Business answering visitors about the company and its services from its own knowledge base."]],t:"WhatsApp RAG assistant",p:"A business wanted instant, accurate WhatsApp replies from its own PDFs and website.",bu:"A Python FastAPI service on the WhatsApp Business API with a retrieval pipeline over PDF and website knowledge.",r:"Customers get answers grounded in the business's own content, around the clock.",x:["FastAPI","WhatsApp API","RAG","Gemini"],l:[["Chat with the bot on WhatsApp (+92 342 0403175)","https://wa.me/923420403175"]]},
+ {a:"voice",c:["Voice AI","Chatbots"],tag:"Voice AI · Healthcare",img:"media/apna-clinic-poster.jpg",s:[["media/apna-clinic-voice.mp4","AI Screening in Jazz’s Apna Clinic app: the patient describes symptoms by voice, the agent asks follow-up questions in Urdu, then recommends the right specialist before the doctor consultation. Patient name blurred."]],t:"AI voice screening for Jazz Apna Clinic",p:"Patients booking a doctor in the Apna Clinic app often don’t know which specialist they need, and many prefer to speak in Urdu rather than type.",bu:"A real-time voice agent that greets the patient, listens to their symptoms, asks relevant follow-up questions, summarises the case and recommends a specialist, all by voice in natural Urdu.",r:"Used by Jazz in the Apna Clinic app as the AI screening step before a doctor consultation.",x:["Speech-to-text","LLM","Text-to-speech","Real-time streaming","Mobile integration"],l:[["UrduX voice AI","https://www.urdux.tech/"]]},
+ {a:"cloud",c:["Chatbots","DevOps","Full stack"],tag:"Legal tech · CTO",img:"shots/lil-editor.jpg",s:[["shots/lil-editor.jpg","Document workspace: a contract open in the in-browser editor, with Alaya, the AI assistant, summarising it and explaining how it can be used in the USA."],["shots/lil-assistant.jpg","Alaya assistant: asks clarifying questions before drafting, then searches the contract library and cites its sources."],["shots/lil-templates.jpg","Contract template library: over 1.4 million searchable, categorised agreements used for retrieval and drafting."],["shots/lil-laws.jpg","Laws and regulations: searchable by country, jurisdiction, institution and document type."],["shots/lil-sanctions.jpg","Sanctions and PEP screening: search names and identifiers against daily-updated global lists, with bulk screening and export."],["shots/lil-site.jpg","LinkInLegal public website: the legal AI that shows its sources."]],t:"LinkInLegal: AI legal workspace with cited answers",p:"Legal teams need answers they can verify, drawn from millions of documents across many jurisdictions.",bu:"As CTO, I lead the platform behind Alaya, an AI legal assistant that puts a citation beside every point. It runs retrieval-augmented generation over 1.5M+ contract templates and laws from 12+ jurisdictions, with document vectorisation and semantic search on MongoDB Atlas, an in-browser editor with AI review, contract drafting, legal translation and sanctions and PEP screening.",r:"A live product for in-house legal teams and law firms. I also scaled the AWS vectorisation pipeline through a large backlog and added CloudWatch alarms and dead-letter-queue monitoring.",x:["RAG","MongoDB Atlas Vector Search","LLMs","AWS EC2 / S3 / SQS","CloudWatch","Docker","ONLYOFFICE"],l:[["Visit LinkInLegal","https://app.linkinlegal.com/"]]},
+ {a:"voice",c:["Voice AI"],tag:"Voice AI · Fintech",t:"Multilingual AI voice bot for banking",p:"Bank call centres handle huge volumes of routine questions, and many customers want to speak naturally, switching between English and Urdu, instead of pressing IVR buttons.",bu:"A real-time multilingual voice agent for a bank’s customers. It holds a natural spoken conversation, understands English, Urdu and mixed speech, answers questions about banking products and services, and guides customers through common requests, all inside a browser call interface.",r:"A live public demo and a recorded walkthrough, built to show banks how voice AI can take routine customer calls around the clock in the languages their customers speak.",img:"media/bank-voice-thumb.jpg",s:[["loom:427034c07b254f9593a1c051cda92264","Multilingual AI voice bot for a bank: a live voice call where the assistant understands the customer, answers in English and Urdu, and handles banking requests."]],x:["Voice pipeline","LLM","Function calling"],l:[["Try the banking voice bot","https://soneri-bank.urdux.tech/"]]},
+ {a:"book",c:["Chatbots"],tag:"Research · Urdu NLP",img:"shots/research-corpus.jpg",s:[["shots/research-corpus.jpg","Roman-Urdu-Parl: Roman-Urdu sentences as people type them, aligned with Urdu script, including spelling variants."],["shots/research-attention.jpg","How the seq2seq model with attention converts Roman Urdu to Urdu script, word by word."]],t:"Roman-Urdu-Parl corpus and transliteration models",p:"Urdu speakers type in Roman script online, but there was little data to train models to understand it.",bu:"One of the largest Roman-Urdu and Urdu parallel corpora, plus some of the first neural transliteration models for the pair.",r:"Used as a benchmark by other research groups.",x:["Seq2seq","Deep learning","Corpus building"],l:[["See how it works","#inside"],["Download Roman-Urdu-Parl 1.0","https://drive.google.com/drive/folders/1yXzE8ejq7EZxIsumIsEbkHdv9eAKUGs9?usp=drive_link"],["Read the journal paper","https://www.semanticscholar.org/paper/Deep-Learning-based-Roman-Urdu-to-Urdu-Alam-Hussain/46dc69b0cb7ed05cb3836c881601c280bcc71c31"],["Read the INMIC paper","https://www.semanticscholar.org/paper/Sequence-to-sequence-networks-for-Roman-Urdu-to-Alam-Hussain/06298ee5be23299ddcaa841f15633406e4e79940"]]}
 ];
+// Paste a Loom share link into "v" on any project to show a "Watch demo" button.
+const TECH={
+"Answero: omnichannel AI customer support":[["AI","OpenAI LLMs with retrieval-augmented generation (RAG), embeddings and grounded answers"],["Knowledge","Website scraper, PDF/TXT/CSV upload and text knowledge, chunked and indexed"],["Data","MongoDB Atlas with Vector Search, AWS S3 for files"],["Backend","Node.js REST API and background worker for scraping and indexing"],["Frontend","React dashboard and embeddable chat widget with no-code designer"],["Channels","Website widget, WhatsApp Cloud API, Meta Graph API for Instagram and Messenger, voice notes"],["Infra","Google Cloud VM (Mumbai), Docker Compose, Caddy reverse proxy, Let’s Encrypt SSL"],["Billing","Token-metered plans, top-up credits, PayFast payments"]],
+"AI voice screening for Jazz Apna Clinic":[["Speech in","Streaming speech-to-text for Urdu and mixed Urdu-English"],["Reasoning","LLM-driven screening dialogue: follow-up questions, symptom summary, specialist mapping"],["Speech out","Natural Urdu text-to-speech, streamed for low latency"],["Integration","Embedded as the AI Screening step in the Apna Clinic mobile app, returning a recommended specialist"],["Deployment","Backend services containerised with Docker"]],
+"Multilingual AI voice bot for banking":[["Speech","Real-time speech-to-text and text-to-speech in English and Urdu"],["Reasoning","LLM conversation flow with function calling for banking actions"],["Interface","Browser-based voice demo with live call controls"],["Deployment","Docker containers behind a Caddy reverse proxy with automatic HTTPS, on a UrduX subdomain"]],
+"LinkInLegal: AI legal workspace with cited answers":[["AI","LLMs with RAG over contracts and laws, citations beside every point"],["Data","MongoDB Atlas as database and vector search"],["Pipeline","Document vectorisation workers in Docker on AWS EC2, fed by an SQS queue"],["Storage","AWS S3 for documents"],["Reliability","CloudWatch alarms, dead-letter-queue monitoring, Docker restart policies and instance right-sizing"],["Editor","ONLYOFFICE in-browser document editor with an AI side panel"],["Features","Contract drafting, legal translation, compliance checks, sanctions and PEP screening"]],
+"WhatsApp RAG assistant":[["Backend","Python FastAPI service"],["Deployment","Docker container behind a Caddy reverse proxy with automatic HTTPS for the webhook endpoint"],["AI","Google Gemini with a retrieval pipeline"],["Knowledge","PDF parsing and website scraping into a searchable knowledge base"],["Channel","WhatsApp Business API with webhooks for real-time messages"]],
+"Answero on the Shopify App Store":[["Shopify","Embedded app on the Shopify Admin API with access to products, Online Store and admin data"],["Sync","Catalog, pages and policies kept in sync as the store changes, with no product limits"],["Storefront","Chat widget answering with prices, stock, product images and links"],["AI","RAG over store content, multilingual text and voice notes"],["Channels","Instagram and Messenger through the Meta Graph API"],["Billing","Shopify recurring billing in USD with 7-day free trials"],["Deployment","Docker container on Google Cloud behind a Caddy reverse proxy at its own app subdomain"],["Stack","Node.js, React, MongoDB Atlas"]],
+"Live SaaS migration from AWS to Google Cloud":[["From","AWS EC2 (Amazon Linux 2023)"],["To","Google Cloud VM in Mumbai, close to users in Pakistan"],["Runtime","Docker Compose: API, worker, Shopify app and super-admin"],["Edge","Caddy reverse proxy with automatic Let’s Encrypt SSL, DNS cut-over"],["Data","MongoDB Atlas (Mumbai) unchanged, S3 kept on AWS"],["Safety","Old servers kept for rollback until the move was verified"]],
+"Roman-Urdu-Parl corpus and transliteration models":[["Data","6.37 million aligned Roman-Urdu and Urdu sentence pairs"],["Models","Sequence-to-sequence encoder-decoder neural networks, with attention"],["Tasks","Roman-Urdu to Urdu transliteration and an Urdu conversational agent"],["Output","Peer-reviewed papers in ACM TALLIP, IJPRAI, IEEE INMIC and IEEE UEMCON"]]
+};
+const stk=p=>{const t=TECH[p.t];if(!t)return `<div class="tech">${p.x.map(x=>`<span>${x}</span>`).join('')}</div>`;return `<div class="stk"><b>Technical details</b><dl>${t.map(([k,v])=>`<dt>${k}</dt><dd>${v}</dd>`).join('')}</dl></div>`};
+const isVid=p=>!!(p.s&&/(\.mp4$|^loom:)/.test(p.s[0][0]));
+const links=p=>{const a=[];if(p.s)a.push(`<button type="button" class="pl${isVid(p)?' vid':''}" data-g="${projects.indexOf(p)}">${isVid(p)?'▶ Watch demo':`Screenshots (${p.s.length})`}</button>`);if(p.v)a.push(`<a class="pl vid" href="${p.v}">▶ Watch demo</a>`);(p.l||[]).forEach(([t,u],i)=>a.push(`<a class="pl${i===0&&!p.v?' go':''}" href="${u}">${t} ↗</a>`));if(!p.l||!p.l.length)a.push(`<a class="pl${p.v?'':' go'}" href="${LINKS.upwork}">Ask me for a live walkthrough</a>`);return `<div class="plinks">${a.join('')}</div>`};
 let cur="All work";
 const tabs=document.getElementById('tabs'),grid=document.getElementById('grid');
 const render=()=>{
  tabs.innerHTML=cats.map(c=>`<button type="button" data-c="${c}" aria-pressed="${c===cur}">${c}</button>`).join('');
- grid.innerHTML=projects.filter(p=>cur==="All work"||p.c.includes(cur)).map(p=>`<article class="proj"><div class="art">${art[p.a]}</div><div class="pbody"><span class="tag">${p.tag}</span><h3>${p.t}</h3><dl><dt>Problem</dt><dd>${p.p}</dd><dt>Built</dt><dd>${p.bu}</dd><dt>Result</dt><dd>${p.r}</dd></dl><div class="tech">${p.x.map(x=>`<span>${x}</span>`).join('')}</div></div></article>`).join('');
+ grid.innerHTML=projects.filter(p=>cur==="All work"||p.c.includes(cur)).map(p=>`<article class="proj">${p.img?`<button type="button" class="art shot" data-g="${projects.indexOf(p)}" aria-label="${isVid(p)?'Watch the demo of':`View ${p.s.length} screenshots of`} ${p.t}"><img src="${p.img}" alt="" loading="lazy" style="--op:${isVid(p)?'center':'top left'}">${/^loom:/.test(p.s[0][0])?'':`<span>${isVid(p)?'▶ Watch the demo':`View ${p.s.length} screenshots`}</span>`}</button>`:`<div class="art">${art[p.a]}</div>`}<div class="pbody"><span class="tag">${p.tag}</span><h3>${p.t}</h3>${p.badge?`<div class="badge"><span class="stars" aria-hidden="true">★★★★★</span>${p.badge}</div>`:''}<dl><dt>Problem</dt><dd>${p.p}</dd><dt>Built</dt><dd>${p.bu}</dd><dt>Result</dt><dd>${p.r}</dd></dl>${stk(p)}${links(p)}</div></article>`).join('');
 };
 tabs.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;cur=b.dataset.c;render();try{localStorage.setItem('pf-tab',cur)}catch(_){}});
 try{const s=localStorage.getItem('pf-tab');if(s&&cats.includes(s))cur=s}catch(_){}
 render();
+
+const lb=document.getElementById('lb'),lbt=document.getElementById('lbtrack'),lbc=document.getElementById('lbcount');
+let lbn=0;
+const lbIdx=()=>Math.round(lbt.scrollLeft/Math.max(1,lbt.clientWidth));
+const lbGo=i=>{const f=lbt.children[Math.max(0,Math.min(lbn-1,i))];if(f)f.scrollIntoView({behavior:'smooth',block:'nearest',inline:'center'})};
+const lbOpen=p=>{lbn=p.s.length;document.getElementById('lbtitle').textContent=p.t;const top=(()=>{try{return window.self===window.top}catch(e){return false}})();
+lbt.innerHTML=p.s.map(([src,cap])=>`<figure>${/^loom:/.test(src)?(top?`<div class="loomwrap"><iframe src="https://www.loom.com/embed/${src.slice(5)}" allowfullscreen allow="autoplay; fullscreen" title="${p.t}"></iframe></div><a class="lbbtn loomlink" href="https://www.loom.com/share/${src.slice(5)}">Open on Loom ↗</a>`:`<a href="https://www.loom.com/share/${src.slice(5)}" class="loomthumb"><img src="${p.img}" alt="${p.t}: watch on Loom"></a><a class="lbbtn loomlink" href="https://www.loom.com/share/${src.slice(5)}">▶ Play on Loom ↗</a>`):/\.mp4$/.test(src)?`<video src="${src}" poster="${src.replace('voice.mp4','frame.jpg')}" controls playsinline preload="metadata"></video>`:`<img src="${src}" alt="${cap}">`}<figcaption>${cap}</figcaption></figure>`).join('');document.querySelector('.lbnav').style.display=lbn>1?'':'none';lb.classList.add('on');document.body.style.overflow='hidden';lbt.scrollLeft=0;lbc.textContent=`1 / ${lbn}`;document.getElementById('lbclose').focus()};
+const lbClose=()=>{lbt.querySelectorAll('video').forEach(v=>v.pause());lb.classList.remove('on');document.body.style.overflow=''};
+lbt.addEventListener('scroll',()=>{lbc.textContent=`${lbIdx()+1} / ${lbn}`});
+document.getElementById('lbprev').onclick=()=>lbGo(lbIdx()-1);
+document.getElementById('lbnext').onclick=()=>lbGo(lbIdx()+1);
+document.getElementById('lbclose').onclick=lbClose;
+document.addEventListener('keydown',e=>{if(!lb.classList.contains('on'))return;if(e.key==='Escape')lbClose();if(e.key==='ArrowRight')lbGo(lbIdx()+1);if(e.key==='ArrowLeft')lbGo(lbIdx()-1)});
+grid.addEventListener('click',e=>{const b=e.target.closest('[data-g]');if(b)lbOpen(projects[+b.dataset.g])});
+
+const corpus=[
+ ["kya haal hai","kia hal hai","کیا حال ہے","How are you doing?"],
+ ["main ghar ja raha hoon","mein ghr ja rha hun","میں گھر جا رہا ہوں","I am going home"],
+ ["mausam bohat acha hai","mosam bohot acha he","موسم بہت اچھا ہے","The weather is very nice"],
+ ["shukriya aap ka","shukria ap ka","شکریہ آپ کا","Thank you"],
+ ["kal milte hain","kl milty hen","کل ملتے ہیں","See you tomorrow"],
+ ["yeh kitne ka hai","ye kitny ka he","یہ کتنے کا ہے","How much is this?"]
+];
+document.getElementById('corp').innerHTML=corpus.map(([a,b,u,e])=>`<tr><td>${a}<br><span class="en" style="font-size:13px">also: ${b}</span><span class="var">variant</span></td><td class="ur">${u}</td><td class="en">${e}</td></tr>`).join('');
+const exs=[
+ {r:["aap","kaise","hain"],u:["آپ","کیسے","ہیں"],e:"How are you?"},
+ {r:["mujhe","kal","appointment","chahiye"],u:["مجھے","کل","اپائنٹمنٹ","چاہیے"],e:"I need an appointment tomorrow."},
+ {r:["mera","card","block","kar","dein"],u:["میرا","کارڈ","بلاک","کر","دیں"],e:"Please block my card."}
+];
+const W=(n,i,j)=>{const d=Math.abs(i-j);return i===j?0.78:d===1?0.16/(1+(n>3)):0.06/(n-1)};
+let ei=0,sel=0;
+const exEl=document.getElementById('ex'),inT=document.getElementById('inT'),outT=document.getElementById('outT'),hm=document.getElementById('hm');
+const draw=()=>{const x=exs[ei],n=x.r.length;
+ exEl.innerHTML=exs.map((e,i)=>`<button type="button" data-i="${i}" aria-pressed="${i===ei}">${e.r.join(' ')}</button>`).join('');
+ const w=x.r.map((_,j)=>W(n,sel,j)),s=w.reduce((a,b)=>a+b,0);
+ inT.innerHTML=x.r.map((t,j)=>`<span class="tok${w[j]/s>.5?' hot':''}">${t}</span>`).join('');
+ outT.innerHTML=x.u.map((t,i)=>`<button type="button" class="tok${i===sel?' sel':''}" data-o="${i}" aria-label="Show attention for word ${i+1}">${t}</button>`).join('');
+ hm.style.gridTemplateColumns=`minmax(70px,auto) repeat(${n},minmax(0,1fr))`;
+ let h='<div></div>'+x.r.map(t=>`<div class="lab">${t}</div>`).join('');
+ x.u.forEach((t,i)=>{const row=x.r.map((_,j)=>W(n,i,j)),rs=row.reduce((a,b)=>a+b,0);
+  h+=`<div class="lab ur">${t}</div>`+row.map(v=>{const p=v/rs;return `<div class="cell${p>.5?' hi':''}" style="background:color-mix(in srgb,var(--coral) ${Math.round(p*100)}%,var(--soft));${i===sel?'outline:2px solid var(--navy)':''}">${p.toFixed(2)}</div>`}).join('')});
+ hm.innerHTML=h;document.getElementById('en').textContent='Meaning: '+x.e;};
+exEl.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;ei=+b.dataset.i;sel=0;draw()});
+outT.addEventListener('click',e=>{const b=e.target.closest('[data-o]');if(!b)return;sel=+b.dataset.o;draw()});
+draw();
+
+const groups=[
+ ["AI and LLMs",["OpenAI","Anthropic Claude","Google Gemini","LangChain","RAG","Embeddings","Function calling","Prompt engineering"]],
+ ["Voice AI",["Streaming speech-to-text","Text-to-speech","Urdu and code-switched speech","Voice notes","Real-time voice calls"]],
+ ["Backend",["Python","FastAPI","Flask","Node.js","REST APIs","Webhooks","Background workers"]],
+ ["Frontend",["React","Next.js","Embeddable chat widgets","No-code designers","Responsive dashboards"]],
+ ["Data and search",["MongoDB Atlas","Atlas Vector Search","Pinecone","AWS S3","Web scraping","PDF parsing"]],
+ ["Cloud and DevOps",["AWS EC2","AWS SQS","AWS IAM","CloudWatch","Google Cloud VMs","Docker","Docker Compose","Caddy","Let’s Encrypt SSL","DNS and Elastic IPs","Dead-letter queues","Cloud migration","Incident post-mortems"]],
+ ["Integrations",["WhatsApp Cloud API","WhatsApp Embedded Signup","Meta Graph API","Instagram and Messenger","Shopify Admin API","Shopify App Store","PayFast payments"]],
+ ["Research and NLP",["Seq2seq models","Attention","Transformers and BERT","Transliteration","Corpus building","Low-resource languages"]]
+];
+document.getElementById('sgrid').innerHTML=groups.map(([h,xs])=>`<div class="sg"><h3>${h}</h3><div>${xs.map(x=>`<span>${x}</span>`).join('')}</div></div>`).join('');
 
 const steps=[
  {i:"search",t:"Discovery",d:"A short call to understand your business problem, users and constraints."},
