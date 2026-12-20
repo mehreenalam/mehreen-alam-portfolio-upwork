@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Dr Mehreen Alam Portfolio</title>
-<meta name="claude:search" content="A one-page freelancer portfolio website for an AI engineer offering chatbots, voice agents, SaaS, full stack, DevOps and automation work. Visitors browse services, filter project case studies, read research credentials and follow links to get in touch by email, LinkedIn or the company site. Deep navy hero with a portrait and a live call transcript card, white service grid and a process route.">
+<meta name="claude:search" content="A one-page freelancer portfolio website for an AI engineer offering chatbots, voice agents, SaaS, full stack, DevOps and automation work. Visitors browse services, filter project case studies, read research credentials and follow links to get in touch by email, LinkedIn or the company site. Near-black hero with serif headline, portrait and a live call transcript card, a hairline service grid, a spec-sheet stack list and project case studies with galleries.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;700;800&family=Inter:wght@400;500;600&family=Noto+Nastaliq+Urdu:wght@400;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;600&display=swap" rel="stylesheet">
 <style>
 /* VOICE confident, senior, warm: a consultant's portfolio for prospective clients
    IDEA a live AI call console: transcripts, waveforms and system routes from her own products
@@ -477,7 +477,7 @@ let cur="All work";
 const tabs=document.getElementById('tabs'),grid=document.getElementById('grid');
 const render=()=>{
  tabs.innerHTML=cats.map(c=>`<button type="button" data-c="${c}" aria-pressed="${c===cur}">${c}</button>`).join('');
- grid.innerHTML=projects.filter(p=>cur==="All work"||p.c.includes(cur)).map(p=>`<article class="proj">${p.img?`<button type="button" class="art shot" data-g="${projects.indexOf(p)}" aria-label="${isVid(p)?'Watch the demo of':`View ${p.s.length} screenshots of`} ${p.t}"><img src="${p.img}" alt="" loading="lazy" style="--op:${isVid(p)?'center':'top left'}">${/^loom:/.test(p.s[0][0])?'':`<span>${isVid(p)?'▶ Watch the demo':`View ${p.s.length} screenshots`}</span>`}</button>`:`<div class="art">${art[p.a]}</div>`}<div class="pbody"><span class="tag">${p.tag}</span><h3>${p.t}</h3>${p.badge?`<div class="badge"><span class="stars" aria-hidden="true">★★★★★</span>${p.badge}</div>`:''}<dl><dt>Problem</dt><dd>${p.p}</dd><dt>Built</dt><dd>${p.bu}</dd><dt>Result</dt><dd>${p.r}</dd></dl>${stk(p)}${links(p)}</div></article>`).join('');
+ grid.innerHTML=projects.filter(p=>cur==="All work"||p.c.includes(cur)).map(p=>`<article class="proj">${p.img?`<button type="button" class="art shot" data-g="${projects.indexOf(p)}" aria-label="${isVid(p)?'Watch the demo of':`View ${p.s.length} screenshots of`} ${p.t}"><img src="${p.img}" alt="" style="--op:${isVid(p)?'center':'top left'}">${/^loom:/.test(p.s[0][0])?'':`<span>${isVid(p)?'▶ Watch the demo':`View ${p.s.length} screenshots`}</span>`}</button>`:`<div class="art">${art[p.a]}</div>`}<div class="pbody"><span class="tag">${p.tag}</span><h3>${p.t}</h3>${p.badge?`<div class="badge"><span class="stars" aria-hidden="true">★★★★★</span>${p.badge}</div>`:''}<dl><dt>Problem</dt><dd>${p.p}</dd><dt>Built</dt><dd>${p.bu}</dd><dt>Result</dt><dd>${p.r}</dd></dl>${stk(p)}${links(p)}</div></article>`).join('');
 };
 tabs.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;cur=b.dataset.c;render();try{localStorage.setItem('pf-tab',cur)}catch(_){}});
 try{const s=localStorage.getItem('pf-tab');if(s&&cats.includes(s))cur=s}catch(_){}
@@ -550,5 +550,121 @@ const steps=[
 document.getElementById('route').innerHTML=steps.map(s=>`<div class="stop"><div class="dot">${svg(s.i)}</div><h3>${s.t}</h3><p>${s.d}</p></div>`).join('');
 }
 </script>
+<style id="theme">
+/* Premium theme: ink + paper + one cobalt accent, editorial serif headlines, tighter rhythm */
+@font-face{font-family:"Geist";src:url(fonts/geist-sans-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Geist";src:url(fonts/geist-sans-latin-500-normal.woff2) format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:"Geist";src:url(fonts/geist-sans-latin-600-normal.woff2) format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:"Geist";src:url(fonts/geist-sans-latin-700-normal.woff2) format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:"Instrument Serif";src:url(fonts/instrument-serif-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Instrument Serif";src:url(fonts/instrument-serif-latin-400-italic.woff2) format("woff2");font-weight:400;font-style:italic;font-display:swap}
+:root{--bg:light-dark(#ffffff,#0c0c0e);--ink:light-dark(#0c0c0e,#ececef);--mut:light-dark(#5c5c66,#9d9da8);--line:light-dark(#e8e8ec,#24242a);--soft:light-dark(#f6f6f7,#131316);--navy:#0c0c0e;--navy2:#131316;--coral:#3355ff;--sky:#a9b8ff}
+body{font-family:Geist,Inter,system-ui,sans-serif;font-size:16px;-webkit-font-smoothing:antialiased}
+h1,h2{font-family:"Instrument Serif",Georgia,serif;font-weight:400;letter-spacing:-.01em;line-height:1.02}
+h2{font-size:clamp(34px,4.2vw,50px)}
+h3{font-family:Geist,Inter,sans-serif;letter-spacing:-.01em}
+.band{padding-block:clamp(40px,5vw,72px)}
+.head{margin-bottom:28px;align-items:end}
+.head p{font-size:16px}
+.lede{font-size:17px}
+/* buttons */
+.btn{border-radius:10px;min-height:44px;font-weight:600;letter-spacing:-.005em}
+.b1{background:#fff;color:#0c0c0e}
+.b1:hover{background:var(--coral);color:#fff}
+nav .b1{background:#fff;color:#0c0c0e}
+.btn:hover{transform:none}
+/* nav */
+nav{background:color-mix(in srgb,#0c0c0e 88%,transparent);border-bottom:1px solid #ffffff14;padding:10px max(5vw,16px)}
+.logo{font-family:"Instrument Serif",Georgia,serif;font-weight:400;font-size:22px}
+.logo span{font-family:Geist,sans-serif;color:#9d9da8;font-size:13px}
+.links a{font-size:14px;color:#b4b4be}
+/* hero */
+.hero{background:#0c0c0e}
+.hero::before{background:radial-gradient(55% 70% at 82% 35%,#1b2350 0%,transparent 70%)}
+.hero h1{font-size:clamp(44px,6vw,76px);margin-top:18px}
+.hero h1 em{font-style:italic;color:var(--sky)}
+.avail{background:transparent;border-color:#ffffff26;font-size:13px}
+.hero .b2{border:1px solid #ffffff40}
+.stats{border-top:1px solid #ffffff1f;gap:12px;margin-top:30px}
+.stats b{font-family:"Instrument Serif",Georgia,serif;font-weight:400;font-size:clamp(30px,3.4vw,40px)}
+.stats span{font-size:13px;color:#8d8d98}
+.photo{border-radius:18px;filter:saturate(.95)}
+.call{border-radius:14px;box-shadow:0 30px 60px -25px #000}
+.wave i{background:var(--coral)}
+.chip{background:#fff;color:#0c0c0e;font-size:12px}
+.ticker{display:none}
+/* services */
+.svc{gap:0;border-top:1px solid var(--line);border-left:1px solid var(--line)}
+.card{border:0;border-right:1px solid var(--line);border-bottom:1px solid var(--line);border-radius:0;padding:22px 22px 20px;background:transparent}
+.ico{width:auto;height:auto;background:none;margin-bottom:12px;justify-content:start}
+.ico svg{width:22px;height:22px;stroke:var(--coral)}
+.card h3{font-size:18px}
+.card p{font-size:14.5px;margin:6px 0 10px}
+.card ul{font-size:14px;margin-bottom:12px;padding-left:16px;color:var(--ink)}
+.tech{gap:0 10px}
+.tech span{background:none;border:0;padding:0;font-size:12.5px;color:var(--mut);font-weight:500}
+.tech span+span::before{content:"·";margin-right:10px;color:var(--line)}
+/* stack as a spec sheet */
+#stack{background:#0c0c0e}
+.sgrid{columns:auto;column-gap:0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 48px}
+.sg{display:grid;grid-template-columns:150px minmax(0,1fr);gap:4px 16px;background:none;border:0;border-top:1px solid #ffffff1a;border-radius:0;padding:14px 0;margin:0}
+.sg h3{font-size:14px;margin:0;color:#fff;font-weight:600}
+.sg div{display:block;line-height:1.55}
+.sg span{background:none;border:0;padding:0;font-size:14px;color:#a9a9b4}
+.sg span+span::before{content:", ";color:#a9a9b4}
+@media(max-width:820px){.sgrid{grid-template-columns:1fr}}
+@media(max-width:480px){.sg{grid-template-columns:1fr}}
+/* work */
+#work{background:var(--soft)}
+.tabs{gap:6px;margin-bottom:22px}
+.tabs button{min-height:38px;border-radius:8px;font:500 14px Geist,Inter,sans-serif;border:1px solid var(--line)}
+.tabs button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.grid{column-gap:16px}
+.grid .proj{margin-bottom:16px}
+.proj{border-radius:16px;border:1px solid var(--line)}
+.art,.art.shot{height:190px}
+.art{background:#0c0c0e}
+.art.shot span{background:#0c0c0ee0;border-radius:8px;font-size:12.5px}
+.pbody{padding:18px 20px 18px}
+.tag{font-size:12.5px;color:var(--coral);font-weight:500}
+.proj h3{font-size:20px;margin:4px 0 10px}
+.proj dl{font-size:14.5px;gap:4px 12px;margin-bottom:12px;line-height:1.5}
+.badge{background:transparent;border-color:var(--line);color:var(--ink);font-size:13px;font-weight:500;border-radius:8px;margin:-4px 0 10px}
+.stk{background:none;border:0;border-top:1px solid var(--line);border-radius:0;padding:12px 0 0;margin:2px 0 0}
+.stk b{font-size:12.5px;color:var(--mut);font-weight:500;margin-bottom:6px}
+.stk dl{font-size:13px;gap:3px 12px;line-height:1.45}
+.stk dt{font-weight:600}
+.plinks{border-top:0;padding-top:12px;margin-top:6px;gap:6px}
+.pl{min-height:36px;border-radius:8px;font-size:13px;font-weight:600;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer;font-family:Geist,Inter,sans-serif}
+.pl.go{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.pl.vid{background:var(--coral);border-color:var(--coral);color:#fff}
+/* research */
+#research{background:#0c0c0e}
+.edu div{background:transparent;border:0;border-top:1px solid #ffffff1a;border-radius:0;padding:12px 0}
+.pubs li{background:transparent;border-left:0;border-top:1px solid #ffffff1a;border-radius:0;padding:12px 0}
+#inside{background:var(--bg)}
+.panel{border-radius:16px;padding:22px}
+.cstats div{border-radius:10px}
+.cstats b{font-family:"Instrument Serif",Georgia,serif;font-weight:400;font-size:28px}
+.ex button{border-radius:8px;min-height:36px;font-family:Geist,Inter,sans-serif;font-weight:500}
+.ex button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.box{background:var(--ink);color:var(--bg);border-radius:8px}
+.box.att{background:var(--coral);color:#fff}
+.tok{border-radius:8px}
+/* process */
+.route::before{height:2px;background:var(--line)}
+.dot{border:2px solid var(--ink);width:46px;height:46px}
+.stop:last-child .dot{border-color:var(--coral)}
+@media(max-width:860px){.route::before{width:2px;background:var(--line)}}
+/* contact */
+#contact{background:#0c0c0e;color:#fff}
+#contact p{color:#b4b4be}
+.cl{border-radius:12px;background:#ffffff0d;color:#fff;border:1px solid #ffffff1f}
+.cl small{color:#9d9da8}
+.cl.main{background:#fff;color:#0c0c0e;border-color:#fff}
+.cl.main small{color:#5c5c66}
+footer{background:#0c0c0e;border-top:1px solid #ffffff14}
+</style>
+
 </body>
 </html>
