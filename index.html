@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Dr Mehreen Alam Portfolio</title>
-<meta name="claude:search" content="A one-page freelancer portfolio website for an AI engineer offering chatbots, voice agents, SaaS, full stack, DevOps and automation work. Visitors browse services, filter project case studies, read research credentials and follow links to Upwork, LinkedIn and the company site. Deep navy hero with a portrait and a live call transcript card, white service grid and a process route.">
+<meta name="claude:search" content="A one-page freelancer portfolio website for an AI engineer offering chatbots, voice agents, SaaS, full stack, DevOps and automation work. Visitors browse services, filter project case studies, read research credentials and follow links to get in touch by email, LinkedIn or the company site. Deep navy hero with a portrait and a live call transcript card, white service grid and a process route.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;700;800&family=Inter:wght@400;500;600&family=Noto+Nastaliq+Urdu:wght@400;600&display=swap" rel="stylesheet">
 <style>
-/* VOICE confident, senior, warm: a consultant's portfolio for Upwork clients
+/* VOICE confident, senior, warm: a consultant's portfolio for prospective clients
    IDEA a live AI call console: transcripts, waveforms and system routes from her own products
    PICTURE portrait beside a live Urdu-English call card with a moving waveform
    COLOUR navy #0F172A (UrduX) dominant, white support, coral #FF6B4A accent, sky #7DD3FC for signals
@@ -51,7 +51,7 @@ nav .btn{min-height:40px;padding:0 16px;font-size:14px}
 <nav><div class="wrap">
   <a class="logo" href="#top">Dr Mehreen Alam<span>AI engineer</span></a>
   <div class="links"><a href="#services">Services</a><a href="#stack">Stack</a><a href="#work">Work</a><a href="#research">Research</a><a href="#inside">How it works</a><a href="#process">Process</a><a href="#contact">Contact</a></div>
-  <a class="btn b1 js-upwork" href="https://www.upwork.com/freelancers/~0123d9e8fe4b15bcd6">Hire me on Upwork</a>
+  <a class="btn b1" href="#contact">Get in touch</a>
 </div></nav>
 
 <style>
@@ -90,12 +90,12 @@ nav .btn{min-height:40px;padding:0 16px;font-size:14px}
 <header class="hero band" id="top"><div class="wrap hgrid">
   <div class="text">
     <div>
-      <span class="avail"><i></i>Available for new Upwork projects</span>
+      <span class="avail"><i></i>Available for new projects</span>
       <h1>I build AI that <em>talks to your customers</em>, and the systems that keep it running.</h1>
       <p class="lede">PhD in Artificial Intelligence, Assistant Professor at FAST-NUCES and founder of UrduX. I design, build and deploy chatbots, voice agents and SaaS products end to end, from the first prototype to production on the cloud.</p>
     </div>
     <div class="cta">
-      <a class="btn b1 js-upwork" href="https://www.upwork.com/freelancers/~0123d9e8fe4b15bcd6">View my Upwork profile</a>
+      <a class="btn b1" href="#contact">Start a project</a>
       <a class="btn b2" href="https://www.urdux.tech/">Visit UrduX</a>
     </div>
     <div class="stats">
@@ -394,10 +394,10 @@ footer a{color:#cbd5e1}
 <section class="band" id="contact"><div class="wrap cgrid">
   <div>
     <h2>Have something in mind? Let's build it.</h2>
-    <p>Send me a message on Upwork with what you're trying to build, even if it's only an idea. I'll reply with a suggested approach and timeline, not just a quote.</p>
+    <p>Tell me what you're trying to build, even if it's only an idea. I'll reply with a suggested approach and timeline, not just a quote.</p>
   </div>
   <div class="cards">
-    <a class="cl main js-upwork" href="https://www.upwork.com/freelancers/~0123d9e8fe4b15bcd6"><span>Message me on Upwork<small>Fastest reply, secure payments</small></span><span aria-hidden="true">→</span></a>
+    <a class="cl main" href="mailto:mehreen.alam@nu.edu.pk?subject=Project%20enquiry"><span>Email me<small>mehreen.alam@nu.edu.pk</small></span><span aria-hidden="true">→</span></a>
     <a class="cl js-linkedin" href="https://www.linkedin.com/in/dr-mehreen-alam-5a1b9720/"><span>LinkedIn<small>15,600+ followers</small></span><span aria-hidden="true">→</span></a>
     <a class="cl" href="https://www.urdux.tech/"><span>UrduX<small>urdux.tech</small></span><span aria-hidden="true">→</span></a>
   </div>
@@ -406,8 +406,7 @@ footer a{color:#cbd5e1}
 
 <script>
 {
-const LINKS={upwork:"https://www.upwork.com/freelancers/~0123d9e8fe4b15bcd6",linkedin:"https://www.linkedin.com/in/dr-mehreen-alam-5a1b9720/"};
-document.querySelectorAll('.js-upwork').forEach(a=>a.href=LINKS.upwork);
+const LINKS={contact:"#contact",linkedin:"https://www.linkedin.com/in/dr-mehreen-alam-5a1b9720/"};
 document.querySelectorAll('.js-linkedin').forEach(a=>a.href=LINKS.linkedin);
 document.getElementById('yr').textContent=new Date().getFullYear();
 
@@ -473,7 +472,7 @@ const TECH={
 };
 const stk=p=>{const t=TECH[p.t];if(!t)return `<div class="tech">${p.x.map(x=>`<span>${x}</span>`).join('')}</div>`;return `<div class="stk"><b>Technical details</b><dl>${t.map(([k,v])=>`<dt>${k}</dt><dd>${v}</dd>`).join('')}</dl></div>`};
 const isVid=p=>!!(p.s&&/(\.mp4$|^loom:)/.test(p.s[0][0]));
-const links=p=>{const a=[];if(p.s)a.push(`<button type="button" class="pl${isVid(p)?' vid':''}" data-g="${projects.indexOf(p)}">${isVid(p)?'▶ Watch demo':`Screenshots (${p.s.length})`}</button>`);if(p.v)a.push(`<a class="pl vid" href="${p.v}">▶ Watch demo</a>`);(p.l||[]).forEach(([t,u],i)=>a.push(`<a class="pl${i===0&&!p.v?' go':''}" href="${u}">${t} ↗</a>`));if(!p.l||!p.l.length)a.push(`<a class="pl${p.v?'':' go'}" href="${LINKS.upwork}">Ask me for a live walkthrough</a>`);return `<div class="plinks">${a.join('')}</div>`};
+const links=p=>{const a=[];if(p.s)a.push(`<button type="button" class="pl${isVid(p)?' vid':''}" data-g="${projects.indexOf(p)}">${isVid(p)?'▶ Watch demo':`Screenshots (${p.s.length})`}</button>`);if(p.v)a.push(`<a class="pl vid" href="${p.v}">▶ Watch demo</a>`);(p.l||[]).forEach(([t,u],i)=>a.push(`<a class="pl${i===0&&!p.v?' go':''}" href="${u}">${t} ↗</a>`));if(!p.l||!p.l.length)a.push(`<a class="pl${p.v?'':' go'}" href="${LINKS.contact}">Ask me for a live walkthrough</a>`);return `<div class="plinks">${a.join('')}</div>`};
 let cur="All work";
 const tabs=document.getElementById('tabs'),grid=document.getElementById('grid');
 const render=()=>{
